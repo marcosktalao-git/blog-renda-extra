@@ -5,7 +5,7 @@ pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-linkedin-renda.jpg'
 tags: ["Renda Extra"]
-keywords: ["linkedin para renda extra", "como ganhar dinheiro no linkedin sem emprego novo", "linkedin marketing de afiliados para iniciantes", "renda extra para profissional CLT no linkedin", "monetizar linkedin com produtos digitais", "linkedin para profissionais que não querem aparecer em video"]
+keywords: ["linkedin para renda extra", "como ganhar dinheiro no linkedin sem emprego novo", "linkedin marketing de afiliados para iniciantes", "renda extra para profissional CLT no linkedin", "monetizar linkedin com produtos digitais", "linkedin para profissionais que não querem aparecer em vídeo"]
 affiliate_cta:
   title: "Quer um passo a passo completo para começar sua renda extra como afiliado?"
   description: "O treinamento da Hotmart mostra exatamente qual produto escolher, como divulgar sem ser invasivo e quanto esperar ganhar — inclusive no LinkedIn."

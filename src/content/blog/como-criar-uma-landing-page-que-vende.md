@@ -4,11 +4,11 @@ description: "Aprenda como criar uma landing page que converte para vender produ
 pubDate: 2026-06-07
 heroImage: '../../assets/hero-landing-page.jpg'
 tags: ["Produto Digital"]
-keywords: ["como criar landing page que vende", "landing page para iniciantes", "pagina de vendas produto digital", "criar pagina de vendas gratis", "landing page sem programar"]
+keywords: ["como criar landing page que vende", "landing page para iniciantes", "página de vendas produto digital", "criar página de vendas grátis", "landing page sem programar"]
 affiliate_cta:
-  title: "Quer vender seu produto digital com uma pagina profissional?"
-  description: "Acesse o metodo completo para criar sua pagina de vendas e comecar a faturar no digital."
-  buttonText: "Quero criar minha pagina"
+  title: "Quer vender seu produto digital com uma página profissional?"
+  description: "Acesse o método completo para criar sua página de vendas e começar a faturar no digital."
+  buttonText: "Quero criar minha página"
   url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---
 

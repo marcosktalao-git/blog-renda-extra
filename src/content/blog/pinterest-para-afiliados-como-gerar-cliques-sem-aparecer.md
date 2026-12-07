@@ -1,14 +1,14 @@
 ---
 title: "Pinterest para afiliados: como gerar cliques sem aparecer"
-description: "Aprenda como usar o Pinterest para gerar cliques em links de afiliado de forma consistente, sem precisar aparecer em video, gravar stories ou ter seguidores."
+description: "Aprenda como usar o Pinterest para gerar cliques em links de afiliado de forma consistente, sem precisar aparecer em vídeo, gravar stories ou ter seguidores."
 pubDate: 2026-06-28
 heroImage: '../../assets/hero-pinterest-afiliado.jpg'
 tags: ["Afiliados"]
 keywords: ["pinterest para afiliados", "como gerar cliques no pinterest", "afiliado sem aparecer pinterest", "pinterest marketing afiliados", "como usar pinterest para vender como afiliado"]
 affiliate_cta:
-  title: "Quer comecar a gerar comissoes como afiliado sem aparecer?"
-  description: "Acesse o treinamento completo para afiliados iniciantes e aprenda a gerar renda de forma anonima."
-  buttonText: "Quero comecar agora"
+  title: "Quer começar a gerar comissões como afiliado sem aparecer?"
+  description: "Acesse o treinamento completo para afiliados iniciantes e aprenda a gerar renda de forma anônima."
+  buttonText: "Quero começar agora"
   url: "https://cakto.app/3RtKUai/?affiliate=Je2BWvVc"
 ---
 

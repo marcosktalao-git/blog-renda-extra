@@ -1,13 +1,13 @@
 ---
 title: "Como escrever uma descrição de produto que converte"
-description: "Aprenda como escrever descrições de produtos digitais que vendem, usando tecnicas de copywriting simples e sem precisar ser redator profissional."
+description: "Aprenda como escrever descrições de produtos digitais que vendem, usando técnicas de copywriting simples e sem precisar ser redator profissional."
 pubDate: 2026-07-05
 heroImage: '../../assets/hero-descricao-produto.jpg'
 tags: ["Afiliados"]
-keywords: ["como escrever descricao de produto", "descricao de produto que vende", "copywriting para afiliados", "como descrever produto digital", "texto de venda produto digital"]
+keywords: ["como escrever descrição de produto", "descrição de produto que vende", "copywriting para afiliados", "como descrever produto digital", "texto de venda produto digital"]
 affiliate_cta:
   title: "Quer aprender a vender produtos digitais com as palavras certas?"
-  description: "Acesse o treinamento completo para afiliados e aprenda a criar conteudo que converte."
+  description: "Acesse o treinamento completo para afiliados e aprenda a criar conteúdo que converte."
   buttonText: "Quero aprender copywriting"
   url: "https://cakto.app/3RtKUai/?affiliate=Je2BWvVc"
 ---

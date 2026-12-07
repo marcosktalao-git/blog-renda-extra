@@ -4,7 +4,7 @@ description: "Aprenda como construir uma segunda renda sendo CLT, sem largar o e
 pubDate: 2026-05-10
 heroImage: '../../assets/hero-segunda-renda.jpg'
 tags: ["Sair da CLT"]
-keywords: ["como montar segunda renda antes de pedir demissao", "segunda renda sendo clt", "renda extra antes de largar emprego", "como ter renda online sendo clt", "construir renda extra"]
+keywords: ["como montar segunda renda antes de pedir demissão", "segunda renda sendo clt", "renda extra antes de largar emprego", "como ter renda online sendo clt", "construir renda extra"]
 affiliate_cta:
   title: "Quer um plano claro para montar sua segunda renda?"
   description: "Acesse o método completo para construir renda online antes de sair da CLT."

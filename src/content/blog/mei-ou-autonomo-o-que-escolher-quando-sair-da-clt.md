@@ -1,13 +1,13 @@
 ---
 title: "MEI ou autônomo: o que escolher quando sair da CLT"
-description: "Entenda as diferencas entre MEI e autonomo para quem vai sair da CLT, quando cada opcao faz sentido e como escolher o regime certo para o seu perfil."
+description: "Entenda as diferenças entre MEI e autônomo para quem vai sair da CLT, quando cada opção faz sentido e como escolher o regime certo para o seu perfil."
 pubDate: 2026-07-19
 heroImage: '../../assets/hero-mei-autonomo.jpg'
 tags: ["Sair da CLT"]
-keywords: ["mei ou autonomo", "diferenca mei autonomo", "o que escolher mei ou autonomo", "mei para quem sai da clt", "como formalizar renda extra"]
+keywords: ["mei ou autônomo", "diferença mei autônomo", "o que escolher mei ou autônomo", "mei para quem sai da clt", "como formalizar renda extra"]
 affiliate_cta:
   title: "Quer estruturar sua renda antes de sair da CLT?"
-  description: "Acesse o metodo completo para construir renda online e se preparar para a transicao com seguranca."
+  description: "Acesse o método completo para construir renda online e se preparar para a transição com segurança."
   buttonText: "Quero me preparar para sair da CLT"
   url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---

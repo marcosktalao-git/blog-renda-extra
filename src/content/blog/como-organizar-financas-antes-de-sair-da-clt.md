@@ -4,10 +4,10 @@ description: "Guia prático para organizar sua vida financeira antes de pedir de
 pubDate: 2026-07-12
 heroImage: '../../assets/hero-financas-clt.jpg'
 tags: ["Sair da CLT"]
-keywords: ["como organizar financas antes de sair da clt", "planejamento financeiro para sair do emprego", "preparacao financeira demissao", "organizar dinheiro antes de empreender", "financas para quem quer sair da clt"]
+keywords: ["como organizar finanças antes de sair da clt", "planejamento financeiro para sair do emprego", "preparação financeira demissão", "organizar dinheiro antes de empreender", "finanças para quem quer sair da clt"]
 affiliate_cta:
   title: "Quer construir sua renda extra antes de sair da CLT?"
-  description: "Acesse o metodo completo para criar renda online sendo CLT e dar o salto com segurança financeira."
+  description: "Acesse o método completo para criar renda online sendo CLT e dar o salto com segurança financeira."
   buttonText: "Quero me preparar financeiramente"
   url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---

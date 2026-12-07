@@ -4,11 +4,11 @@ description: "Estratégias reais de renda extra para pais e mães com filhos peq
 pubDate: 2026-05-24
 heroImage: '../../assets/hero-filhos-pequenos.jpg'
 tags: ["Renda Extra"]
-keywords: ["renda extra para quem tem filhos pequenos", "renda extra para maes", "como ganhar dinheiro com filhos em casa", "renda extra para pais CLT", "trabalhar em casa com filhos"]
+keywords: ["renda extra para quem tem filhos pequenos", "renda extra para mães", "como ganhar dinheiro com filhos em casa", "renda extra para pais CLT", "trabalhar em casa com filhos"]
 affiliate_cta:
   title: "Quer um plano de renda extra que cabe na sua rotina?"
-  description: "Metodo completo para quem tem pouco tempo e quer construir uma segunda renda sem abrir mao da familia."
-  buttonText: "Quero conhecer o metodo"
+  description: "Método completo para quem tem pouco tempo e quer construir uma segunda renda sem abrir mão da família."
+  buttonText: "Quero conhecer o método"
   url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
