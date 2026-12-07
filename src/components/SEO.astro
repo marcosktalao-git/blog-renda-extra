@@ -53,6 +53,7 @@ if (type === 'article' && article) {
 			canonicalUrl,
 			pubDate: article.pubDate,
 			updatedDate: article.updatedDate,
+			site: Astro.site,
 		}),
 	);
 }

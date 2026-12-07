@@ -35,6 +35,7 @@ export function buildArticleJsonLd(options: {
 	pubDate: Date;
 	updatedDate?: Date;
 	author?: string;
+	site?: URL | string;
 }) {
 	const {
 		title,
@@ -44,6 +45,7 @@ export function buildArticleJsonLd(options: {
 		pubDate,
 		updatedDate,
 		author = SITE_AUTHOR,
+		site,
 	} = options;
 
 	return {
@@ -57,10 +59,17 @@ export function buildArticleJsonLd(options: {
 		author: {
 			'@type': 'Person',
 			name: author,
+			url: absoluteUrl('/about/', site),
 		},
 		publisher: {
 			'@type': 'Organization',
 			name: SITE_TITLE,
+			logo: {
+				'@type': 'ImageObject',
+				url: absoluteUrl('/logo.png', site),
+				width: 512,
+				height: 512,
+			},
 		},
 		mainEntityOfPage: {
 			'@type': 'WebPage',
