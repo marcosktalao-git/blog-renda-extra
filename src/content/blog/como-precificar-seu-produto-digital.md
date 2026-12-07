@@ -4,11 +4,11 @@ description: "Aprenda como definir o preço certo para seu produto digital, evit
 pubDate: 2026-06-14
 heroImage: '../../assets/hero-precificacao.jpg'
 tags: ["Produto Digital"]
-keywords: ["como precificar produto digital", "preco para ebook", "quanto cobrar por curso online", "precificacao produto digital", "definir preco infoproduto"]
+keywords: ["como precificar produto digital", "preço para ebook", "quanto cobrar por curso online", "precificação produto digital", "definir preço infoproduto"]
 affiliate_cta:
-  title: "Quer lancar seu produto digital com a estrategia certa?"
-  description: "Acesse o metodo completo para criar, precificar e vender seu primeiro produto digital."
-  buttonText: "Quero lancar meu produto"
+  title: "Quer lançar seu produto digital com a estratégia certa?"
+  description: "Acesse o método completo para criar, precificar e vender seu primeiro produto digital."
+  buttonText: "Quero lançar meu produto"
   url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---
 
@@ -34,7 +34,7 @@ Use essa faixa para: ebooks, guias práticos, templates e mini cursos de até 2 
 
 O raciocínio por trás dessa faixa é simples: quando o valor está abaixo de R$ 50, a decisão de compra é mais emocional do que racional. A pessoa não faz uma análise profunda de custo-benefício — ela compra porque o valor parece justo e o risco é baixo. Isso é vantajoso para quem está começando e ainda não tem prova social robusta.
 
-### Precificacao por transformacao
+### Precificação por transformação
 
 Produtos que entregam uma transformação clara e mensurável suportam preços maiores. Um curso que ensina a ganhar a primeira comissão como afiliado pode ser vendido por R$ 197 a R$ 497 — porque o retorno potencial justifica o investimento.
 
@@ -42,7 +42,7 @@ A pergunta que guia essa faixa é: quanto vale para o comprador resolver esse pr
 
 A precificação por transformação exige que você deixe claro no material de vendas qual é o resultado esperado. Não basta dizer "você vai aprender". É preciso dizer "você vai conseguir fazer X em Y tempo, e isso vale Z reais para você". Quando a relação custo-benefício é óbvia, o preço alto não é obstáculo.
 
-### Precificacao por posicionamento
+### Precificação por posicionamento
 
 Mentorias, consultorias e produtos premium podem ser vendidos por R$ 997 ou mais. Nessa faixa, o preço alto é parte do posicionamento — comunica exclusividade e acesso diferenciado.
 
@@ -58,7 +58,7 @@ Antes de definir qualquer número, veja quanto custam produtos similares ao seu 
 
 Responda: qual problema o seu produto resolve? Quanto vale resolver esse problema para o comprador? Se a resposta for "economizar R$ 200 por mês", seu produto pode ser vendido por R$ 47 a R$ 97 com facilidade.
 
-### Passo 3: considere a comissao para afiliados
+### Passo 3: considere a comissão para afiliados
 
 Se você pretende ter afiliados divulgando seu produto, a comissão precisa ser atrativa em valor absoluto. Produtos abaixo de R$ 47 pagam comissões baixas em reais — o que desinteressa afiliados profissionais.
 
@@ -68,19 +68,19 @@ Para atrair afiliados ativos, o ideal é ter comissão mínima de R$ 30 a R$ 40 
 
 O preço não precisa ser definitivo no lançamento. Comece com um preço de lançamento — geralmente 30% abaixo do preço regular — e aumente depois das primeiras vendas. Isso cria urgência e recompensa os compradores iniciais.
 
-## Erros comuns na precificacao
+## Erros comuns na precificação
 
-### Copiar o preco do concorrente sem entender o posicionamento dele
+### Copiar o preço do concorrente sem entender o posicionamento dele
 
 Um produto de R$ 27 de um produtor com 10 mil seguidores e autoridade consolidada tem contexto diferente do seu produto de R$ 27 lançado do zero. O concorrente pode vender barato porque ganha em escala. Você precisa de margem para crescer. Pesquise referências, mas não copie cegamente.
 
-### Baixar o preco quando as vendas param
+### Baixar o preço quando as vendas param
 
 Vendas paradas raramente são problema de preço — são problema de tráfego ou de comunicação do produto. Antes de baixar o preço, teste mudar a headline, os benefícios apresentados ou o canal de divulgação.
 
 O reflexo de baixar o preço ao primeiro sinal de vendas baixas é compreensível mas perigoso. Você pode entrar em uma espiral de reduções que desvaloriza o produto e ainda não resolve o problema real, que é a comunicação. Na maioria dos casos, o problema não é o preço — é o visitante não entender por que ele deveria comprar.
 
-### Nao reajustar com o tempo
+### Não reajustar com o tempo
 
 Conforme você acumula depoimentos, resultados e autoridade, o preço do produto pode e deve subir. Manter o mesmo preço por anos deixa dinheiro na mesa.
 
