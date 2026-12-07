@@ -16,9 +16,10 @@ interface Props {
 	keywords?: string[];
 	article?: ArticleSeoData;
 	breadcrumbs?: BreadcrumbItem[];
+	noindex?: boolean;
 }
 
-const { title, description, headline, image, type, keywords, article, breadcrumbs } = Astro.props;
+const { title, description, headline, image, type, keywords, article, breadcrumbs, noindex = false } = Astro.props;
 ---
 
 <!doctype html>
@@ -26,7 +27,7 @@ const { title, description, headline, image, type, keywords, article, breadcrumb
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width,initial-scale=1" />
-		<meta name="robots" content="index, follow" />
+		<meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<link rel="sitemap" href="/sitemap-index.xml" />

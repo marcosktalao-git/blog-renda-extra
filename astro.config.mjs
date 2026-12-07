@@ -11,7 +11,12 @@ export default defineConfig({
   // ⚠️ Troque pelo domínio real antes do deploy na Vercel
   site: 'https://blog-renda-extra.vercel.app',
 
-  integrations: [mdx(), sitemap()],
+  integrations: [
+    mdx(),
+    sitemap({
+      filter: (page) => !page.endsWith('/obrigado/'),
+    }),
+  ],
 
   build: {
     inlineStylesheets: 'always',
