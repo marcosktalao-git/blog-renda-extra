@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE_TITLE } from '../consts';
+import { SITE_TITLE, SITE_AUTHOR } from '../consts';
 ---
 <BaseLayout
 	title={`Sobre | ${SITE_TITLE}`}
@@ -10,6 +10,7 @@ import { SITE_TITLE } from '../consts';
 		<header class="mb-12">
 			<p class="text-sm font-semibold tracking-widest text-accent uppercase">Sobre</p>
 			<h1 class="mt-3 font-serif text-3xl font-semibold text-fg sm:text-4xl">Quem escreve aqui</h1>
+			<p class="mt-3 text-lg font-medium text-fg">{SITE_AUTHOR}</p>
 		</header>
 		<div class="prose-custom space-y-6 text-muted">
 			<p class="text-lg leading-relaxed text-fg">

@@ -6,7 +6,7 @@ import AffiliateCTA from '../components/AffiliateCTA.astro';
 import EbookBanner from '../components/EbookBanner.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import BaseLayout from './BaseLayout.astro';
-import { SITE_TITLE, tagToSlug } from '../consts';
+import { SITE_TITLE, SITE_AUTHOR, tagToSlug } from '../consts';
 
 interface Props extends CollectionEntry<'blog'>['data'] {
 	slug: string;
@@ -23,6 +23,12 @@ const {
 	keywords,
 	affiliate_cta,
 } = Astro.props;
+
+const showUpdated =
+	updatedDate &&
+	(updatedDate.getFullYear() !== pubDate.getFullYear() ||
+		updatedDate.getMonth() !== pubDate.getMonth() ||
+		updatedDate.getDate() !== pubDate.getDate());
 
 const breadcrumbs = [
 	{ name: 'Home', path: '/' },
@@ -62,9 +68,12 @@ const breadcrumbs = [
 			</h1>
 			<p class="mt-4 text-lg leading-relaxed text-muted">{description}</p>
 			<div class="mt-6 flex flex-wrap items-center justify-center gap-3 text-sm text-subtle">
+				<span>
+					Por <a href="/about/" class="font-medium text-accent no-underline hover:underline">{SITE_AUTHOR}</a>
+				</span>
 				<FormattedDate date={pubDate} />
 				{
-					updatedDate && (
+					showUpdated && (
 						<span>
 							· Atualizado em <FormattedDate date={updatedDate} />
 						</span>
