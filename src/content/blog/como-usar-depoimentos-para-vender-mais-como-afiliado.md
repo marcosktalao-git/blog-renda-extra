@@ -67,7 +67,7 @@ Não peça "escreve um depoimento aí". Pergunte específico: "O que você mais 
 
 ### Depoimento estruturado (guia rápido)
 
-Peça: nome, idade ou profissão, qual era o problema antes, como o produto ajudou, resultado específico (se possível numerico). Exemplo: "Antes da planilha eu gastava 3 horas por mês organizando contas. Agora gasto 20 minutos."
+Peça: nome, idade ou profissão, qual era o problema antes, como o produto ajudou, resultado específico (se possível numérico). Exemplo: "Antes da planilha eu gastava 3 horas por mês organizando contas. Agora gasto 20 minutos."
 
 Um modelo simples que ajuda a pessoa a dar o depoimento completo: "Meu nome é [nome], sou [profissão/idade]. Antes de conhecer o [produto], eu tinha [problema específico]. Depois de usar por [período], consegui [resultado numérico]. Recomendo porque [motivo sincero]." Com esse formato, você guia a pessoa sem precisar que ela pense no que escrever — o que aumenta a chance de ela responder.
 

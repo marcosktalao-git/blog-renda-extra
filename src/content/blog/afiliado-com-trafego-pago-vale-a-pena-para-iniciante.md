@@ -167,7 +167,7 @@ Facebook Ads, porque permite segmentação mais refinada por interesses. Google 
 
 ### Quanto tempo leva para ver resultado com tráfego pago?
 
-Com orçamento adequado e segmentação correta, os primeiros resultados aparecem entre 3 a 7 dias. Mas o ideal é considerar os primeiros 30 dias como periodo de aprendizado e otimizacao.
+Com orçamento adequado e segmentação correta, os primeiros resultados aparecem entre 3 a 7 dias. Mas o ideal é considerar os primeiros 30 dias como período de aprendizado e otimização.
 
 ## Conclusão
 

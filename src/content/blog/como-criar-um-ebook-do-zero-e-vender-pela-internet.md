@@ -77,7 +77,7 @@ Um ebook de 25 a 40 páginas pode ser criado em um fim de semana dedicado. Se vo
 
 **3. Escolher um tema amplo demais.** "Como ganhar dinheiro" não vende. "Como ganhar R$ 500 extras por mês vendendo marmitas congeladas" vende porque é específico e a pessoa consegue se imaginar fazendo.
 
-**4. Publicar e esquecer.** Depois que o ebook está no ar, você precisa continuar divulgando. Muitos criadores publicam, vendem algumas cópias para conhecidos e param. O ebook continua vendo por meses se você continuar criando conteúdo sobre o tema.
+**4. Publicar e esquecer.** Depois que o ebook está no ar, você precisa continuar divulgando. Muitos criadores publicam, vendem algumas cópias para conhecidos e param. O ebook continua vendendo por meses se você continuar criando conteúdo sobre o tema.
 
 **5. Ignorar o feedback dos primeiros compradores.** Os primeiros leitores vão apontar o que está faltando, o que ficou confuso, o que poderia ser melhor. Use esse feedback para atualizar o ebook e aumentar a taxa de satisfação e de recomendação.
 
