@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<BaseLayout
+  title={`Política de Cookies | ${SITE_TITLE}`}
+  description="Saiba quais cookies e serviços de terceiros o blog Renda Extra na Prática usa e como controlar cookies no seu navegador."
+>
+  <section class="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+    <header class="mb-12">
+      <p class="text-sm font-semibold tracking-widest text-accent uppercase">Legal</p>
+      <h1 class="mt-3 font-serif text-3xl font-semibold text-fg sm:text-4xl">Política de Cookies</h1>
+      <p class="mt-4 text-lg text-muted">Última atualização: dezembro de 2026</p>
+    </header>
+
+    <div class="space-y-8 text-muted">
+
+      <div>
+        <h2 class="font-serif text-xl font-semibold text-fg mb-3">O que são cookies</h2>
+        <p>Cookies são pequenos arquivos que um site pode guardar no seu navegador, por exemplo para lembrar preferências ou medir a audiência.</p>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-xl font-semibold text-fg mb-3">Como este site funciona hoje</h2>
+        <p>Neste momento, este site não define cookies próprios e não usa cookies de análise de audiência nem de publicidade.</p>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-xl font-semibold text-fg mb-3">Serviços de terceiros</h2>
+        <p>Mesmo sem cookies próprios, alguns serviços recebem dados técnicos quando você usa o site:</p>
+        <ul class="mt-3 list-disc pl-6 space-y-2">
+          <li>Google Fonts: ao carregar as fontes, o Google recebe o seu endereço IP e dados do seu navegador.</li>
+          <li>Vercel: serviço de hospedagem, que pode registrar dados técnicos de acesso.</li>
+          <li>Formspree: recebe os dados que você enviar pelos formulários.</li>
+          <li>Links externos: ao clicar em um link para outro site, como Kiwify, Cakto ou Google Drive, esse site pode usar os próprios cookies, regidos pela política dele.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-xl font-semibold text-fg mb-3">Mudanças futuras</h2>
+        <p>Se o site passar a usar anúncios do Google AdSense ou ferramentas de análise de audiência, esta página será atualizada e um aviso de cookies pedirá o seu consentimento antes de qualquer cookie não essencial ser carregado.</p>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-xl font-semibold text-fg mb-3">Como controlar cookies</h2>
+        <p>Você pode bloquear ou apagar cookies nas configurações do seu navegador. Isso pode afetar o funcionamento de outros sites que você visita.</p>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-xl font-semibold text-fg mb-3">Contato</h2>
+        <p>Dúvidas sobre esta política: <a href="mailto:meucontato.negocios@gmail.com" class="text-accent hover:underline">meucontato.negocios@gmail.com</a>. Veja também a nossa Política de Privacidade em <a href="/politica-de-privacidade/" class="text-accent hover:underline">/politica-de-privacidade/</a>.</p>
+      </div>
+
+    </div>
+  </section>
+</BaseLayout>
