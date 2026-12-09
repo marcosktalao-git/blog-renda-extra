@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-pesquisas-remuneradas.jpg'
 tags: ["Renda Extra"]
 keywords: ["pesquisas remuneradas", "pesquisa paga", "ganhar dinheiro com pesquisa", "sites de pesquisa remunerada", "pesquisa remunerada vale a pena"]
-affiliate_cta:
-  title: "Guia completo de renda extra online"
-  description: "Descubra quais estratégias de renda extra realmente funcionam e quanto você pode ganhar em cada uma."
-  buttonText: "Ver guia completo"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Você viu anúncios prometendo dinheiro fácil respondendo pesquisas. "Ganhe até R$ 50 por pesquisa", "Responda perguntas e receba no Pix", "Renda extra sem sair de casa". Parece bom demais para ser verdade.

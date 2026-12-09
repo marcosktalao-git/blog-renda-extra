@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-instagram-sem-rosto.jpg'
 tags: ["Renda Extra"]
 keywords: ["renda extra com Instagram sem aparecer", "Instagram sem mostrar o rosto", "ganhar dinheiro no Instagram", "divulgar produtos como afiliado no Instagram", "Instagram para iniciantes"]
-affiliate_cta:
-  title: "Quer um passo a passo completo para começar sua renda extra como afiliado?"
-  description: "Guia completo com qual produto escolher, como divulgar e quanto esperar ganhar."
-  buttonText: "Ver guia completo"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Você chega do trabalho, abre o Instagram, vê tanta gente ganhando dinheiro por lá e pensa: "Mas eu não quero aparecer…"

@@ -5,11 +5,6 @@ pubDate: 2026-05-31
 heroImage: '../../assets/hero-habilidade-dinheiro.jpg'
 tags: ["Renda Extra"]
 keywords: ["como ganhar dinheiro com o que sabe fazer", "transformar habilidade em renda", "renda extra com conhecimento", "monetizar habilidades", "ganhar dinheiro com talento"]
-affiliate_cta:
-  title: "Quer transformar seu conhecimento em renda extra?"
-  description: "Acesse o método completo para criar e vender seu primeiro produto digital a partir do que você já sabe."
-  buttonText: "Quero começar agora"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 A maioria das pessoas que busca [renda extra](/blog/como-ter-renda-extra-sendo-clt) acredita que precisa aprender algo completamente novo. Fazer um curso, dominar uma ferramenta, estudar por meses antes de começar.

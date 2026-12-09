@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-metricas-afiliado.jpg'
 tags: ["Afiliados"]
 keywords: ["métricas de link de afiliado", "analisar link de afiliado", "taxa de conversão afiliado", "cliques vs vendas afiliado", "como melhorar conversão de afiliado"]
-affiliate_cta:
-  title: "Comece como afiliado com estratégia"
-  description: "Guia completo com métricas, escolha de produtos e estratégias de divulgação que realmente convertem."
-  buttonText: "Quero aprender como afiliado"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Muitos afiliados divulgam links e torcem para vender. Não acompanham dados, não sabem quantas pessoas clicaram nem por que uma divulgação vendeu e outra não. É como pilotar de olhos fechados.

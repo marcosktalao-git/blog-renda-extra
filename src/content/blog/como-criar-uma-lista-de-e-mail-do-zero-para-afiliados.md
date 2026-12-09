@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-lista-email.jpg'
 tags: ["Afiliados"]
 keywords: ["lista de e-mail para afiliados", "criar lista de e-mail do zero", "email marketing para afiliados", "construir lista de contatos", "newsletter para afiliados iniciantes"]
-affiliate_cta:
-  title: "Guia completo de marketing de afiliados"
-  description: "Aprenda a construir sua audiência e gerar vendas como afiliado — incluindo estratégias de e-mail marketing."
-  buttonText: "Quero começar como afiliado"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 A maioria dos afiliados iniciantes foca tudo no Instagram. Postam carrosséis, fazem reels, respondem comentários. Depois de meses de trabalho, percebem que o alcance caiu, o algoritmo mudou e a lista de seguidores não virou lista de clientes.

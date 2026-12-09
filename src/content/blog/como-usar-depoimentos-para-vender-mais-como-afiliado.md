@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-depoimentos-afiliado.jpg'
 tags: ["Afiliados"]
 keywords: ["depoimentos para afiliados", "prova social afiliado", "usar depoimentos para vender", "como pedir depoimento", "depoimento de cliente afiliado"]
-affiliate_cta:
-  title: "Guia completo de marketing de afiliados"
-  description: "Estratégias comprovadas para divulgar produtos e gerar vendas como afiliado, incluindo uso de provas sociais."
-  buttonText: "Quero aprender como afiliado"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Depoimento é uma das ferramentas de venda mais poderosas que existem. Quando alguém diz que um produto resolveu seu problema, o impacto é muito maior que qualquer texto de vendas que você possa escrever. É por isso que marcas e afiliados investem tanto em coletar e exibir provas sociais.

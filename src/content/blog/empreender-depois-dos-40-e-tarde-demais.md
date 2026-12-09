@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-empreender-depois-dos-40.jpg'
 tags: ["Sair da CLT"]
 keywords: ["empreender depois dos 40", "começar negócio depois dos 40", "empreendedorismo para maiores de 40", "segunda carreira", "mudança de carreira depois dos 40"]
-affiliate_cta:
-  title: "Guia completo de transição de carreira"
-  description: "Aprenda o passo a passo para sair da CLT com segurança e construir seu negócio próprio."
-  buttonText: "Quero planejar minha transição"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Você tem mais de 40 anos, trabalha com CLT há décadas e sente que o tempo está passando. Olha para jovens empreendedores e pensa: "Já era, perdi a hora".

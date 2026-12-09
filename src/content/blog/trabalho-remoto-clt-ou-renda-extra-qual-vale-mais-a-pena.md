@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-trabalho-remoto-clt.jpg'
 tags: ["Sair da CLT"]
 keywords: ["trabalho remoto CLT vs renda extra", "home office CLT ou empreender", "CLT remoto vs negócio próprio", "vale mais a pena CLT remoto ou renda extra", "comparação CLT vs autônomo"]
-affiliate_cta:
-  title: "Guia completo de transição de carreira"
-  description: "Compare os modelos e descubra o melhor caminho para sua renda e liberdade financeira."
-  buttonText: "Quero planejar minha transição"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Depois da pandemia, o trabalho remoto CLT se tornou realidade para milhões de brasileiros. Ao mesmo tempo, cresceu o número de pessoas construindo renda extra como autônomos digitais.

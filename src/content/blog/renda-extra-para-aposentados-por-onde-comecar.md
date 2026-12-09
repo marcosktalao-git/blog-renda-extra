@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-renda-extra-aposentado.jpg'
 tags: ["Renda Extra"]
 keywords: ["renda extra para aposentados", "como ganhar dinheiro depois dos 60", "complementar aposentadoria em casa", "renda extra para idosos na internet", "segunda renda para quem já é aposentado", "trabalhar de casa na aposentadoria"]
-affiliate_cta:
-  title: "Quer um passo a passo que cabe na sua rotina de aposentado?"
-  description: "Método completo para quem quer começar no digital sem pressa, sem pressão e sem complicação. Você aprende no seu ritmo."
-  buttonText: "Quero conhecer o método"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Você passou uma vida inteira trabalhando. Agora que chegou a aposentadoria, o tempo que tanto falta para os outros — sobra para você. Mas sobra também uma sensação incômoda: a aposentadoria paga as contas, mas não dá o mesmo propósito que o trabalho dava.

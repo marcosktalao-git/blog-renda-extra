@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-youtube-afiliado.jpg'
 tags: ["Afiliados"]
 keywords: ["YouTube afiliado sem aparecer", "YouTube sem mostrar o rosto", "canal no YouTube sem rosto", "ganhar dinheiro no YouTube como afiliado", "YouTube para afiliados iniciantes"]
-affiliate_cta:
-  title: "Guia completo de marketing de afiliados"
-  description: "Aprenda as melhores estratégias para divulgar produtos como afiliado, incluindo YouTube e outras plataformas."
-  buttonText: "Quero começar como afiliado"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 O YouTube é o segundo maior mecanismo de busca do mundo — perdendo apenas para o Google. As pessoas vão até ele para aprender, resolver problemas e tomar decisões de compra.

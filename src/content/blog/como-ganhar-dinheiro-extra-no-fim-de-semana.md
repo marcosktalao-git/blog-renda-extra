@@ -6,11 +6,6 @@ updatedDate: 2026-07-06
 heroImage: '../../assets/hero-fim-de-semana.jpg'
 tags: ["Renda Extra"]
 keywords: ["ganhar dinheiro extra no fim de semana", "renda extra fim de semana", "trabalhar de casa fim de semana", "renda extra para CLT", "como ganhar dinheiro em casa"]
-affiliate_cta:
-  title: "Quer um método passo a passo para sua primeira renda extra?"
-  description: "Conheça o curso mais completo para quem quer começar no digital sem largar o emprego."
-  buttonText: "Ver o método completo"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 O fim de semana chega, as contas não param e a sensação de que o salário nunca vai ser suficiente bate forte.

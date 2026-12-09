@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-planilhas-vender.jpg'
 tags: ["Produto Digital"]
 keywords: ["criar planilhas para vender", "vender planilhas online", "planilhas digitais", "planilha financeira para vender", "como ganhar dinheiro com planilhas"]
-affiliate_cta:
-  title: "Crie e venda seus produtos digitais"
-  description: "Plataforma completa para hospedar e vender planilhas, ebooks, cursos e templates. Você só paga quando vender."
-  buttonText: "Criar conta gratuita"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Planilha digital é um dos produtos digitais mais simples de criar e com maior margem de lucro. Diferente de um curso, você não grava vídeo. Diferente de um ebook, você não escreve páginas e páginas. Você cria uma vez e vende quantas vezes quiser, sem custo de reprodução.

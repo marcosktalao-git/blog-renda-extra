@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-fotos-banco-imagens.jpg'
 tags: ["Renda Extra"]
 keywords: ["vender fotos em banco de imagens", "renda extra com fotografia", "banco de imagens para vender fotos", "ganhar dinheiro com fotos", "Shutterstock contribuidor"]
-affiliate_cta:
-  title: "Guia completo de renda extra online"
-  description: "Descubra as melhores formas de gerar renda extra, incluindo venda de fotos e outros modelos digitais."
-  buttonText: "Quero minha renda extra"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Vender fotos em banco de imagens é uma daquelas formas de renda extra que parece boa demais para ser verdade. Você tira uma foto, envia para um site, e toda vez que alguém baixa, você ganha alguns centavos ou dólares.

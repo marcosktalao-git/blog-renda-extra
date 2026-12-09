@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-aviso-previo.jpg'
 tags: ["Sair da CLT"]
 keywords: ["aviso prévio CLT", "direitos ao pedir demissão", "saída da CLT direitos", "aviso prévio trabalhado ou indenizado", "o que levar em conta antes de sair do emprego"]
-affiliate_cta:
-  title: "Checklist completo para sair da CLT"
-  description: "Planeje sua transição com segurança: checklist financeiro, emocional, profissional e jurídico."
-  buttonText: "Quero o checklist completo"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Você decidiu sair da CLT. Mas antes de protocolar o pedido de demissão, precisa entender o que acontece com cada direito trabalhista acumulado ao longo dos anos.

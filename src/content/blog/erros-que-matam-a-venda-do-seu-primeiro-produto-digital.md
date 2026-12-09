@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-erros-produto-digital.jpg'
 tags: ["Produto Digital"]
 keywords: ["erros produto digital", "vender produto digital", "primeiro produto digital erro", "produto digital não vende", "como não errar no produto digital"]
-affiliate_cta:
-  title: "Guia completo para criar e vender produto digital"
-  description: "Aprenda o passo a passo do primeiro produto digital à primeira venda, sem erros comuns de iniciante."
-  buttonText: "Quero criar meu produto digital"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Você passou semanas criando seu primeiro produto digital. Escreveu, formatou, subiu na plataforma e esperou as vendas acontecerem. Uma semana depois, zero vendas. Duas semanas, zero vendas. O que deu errado?

@@ -5,11 +5,6 @@ pubDate: 2026-05-10
 heroImage: '../../assets/hero-segunda-renda.jpg'
 tags: ["Sair da CLT"]
 keywords: ["como montar segunda renda antes de pedir demissão", "segunda renda sendo clt", "renda extra antes de largar emprego", "como ter renda online sendo clt", "construir renda extra"]
-affiliate_cta:
-  title: "Quer um plano claro para montar sua segunda renda?"
-  description: "Acesse o método completo para construir renda online antes de sair da CLT."
-  buttonText: "Quero meu plano de renda extra"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Pedir demissão sem ter uma segunda renda funcionando é um dos erros mais caros que alguém pode cometer no digital.

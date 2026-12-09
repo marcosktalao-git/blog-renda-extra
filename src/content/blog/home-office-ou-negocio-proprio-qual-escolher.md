@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-home-office-negocio-proprio.jpg'
 tags: ["Renda Extra"]
 keywords: ["home office vs negócio próprio", "home office ou empreender", "trabalho remoto vs negócio próprio", "home office como renda extra", "vale mais a pena home office ou negócio próprio"]
-affiliate_cta:
-  title: "Guia de renda extra e transição de carreira"
-  description: "Descubra o melhor caminho para você: home office, negócio próprio ou os dois juntos."
-  buttonText: "Quero descobrir meu caminho"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Duas realidades estão sobre a mesa do trabalhador CLT hoje de um jeito que não estavam há cinco anos. De um lado, o home office que virou opção real em muitas empresas. Do outro, a possibilidade de construir um negócio próprio com baixo investimento inicial.

@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-imposto-renda-autonomo.jpg'
 tags: ["Sair da CLT"]
 keywords: ["declarar imposto de renda autônomo", "IR para autônomo", "imposto de renda MEI", "declaração de renda autônomo", "como declarar renda extra no imposto de renda"]
-affiliate_cta:
-  title: "Guia de transição financeira para sair da CLT"
-  description: "Planeje sua saída da CLT com segurança, incluindo a parte fiscal e tributária que todo autônomo precisa saber."
-  buttonText: "Quero planejar minha transição"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Uma das maiores dúvidas de quem sai da CLT e começa a trabalhar por conta própria é: como declarar imposto de renda? Na CLT, a empresa declarava tudo. Como autônomo, a responsabilidade é sua.

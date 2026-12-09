@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-newsletter-paga.jpg'
 tags: ["Produto Digital"]
 keywords: ["criar newsletter paga", "newsletter paga como criar", "monetizar newsletter", "newsletter por assinatura", "renda extra com newsletter"]
-affiliate_cta:
-  title: "Quer criar seu primeiro produto digital?"
-  description: "Plataforma completa para hospedar, vender e entregar seu produto digital. Você só paga quando vender."
-  buttonText: "Criar conta gratuita"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Newsletter paga é um dos melhores produtos digitais para iniciar. Não exige gravação de vídeo, edição ou plataforma cara — só escrever com regularidade sobre um tema que você domina. Diferente de ebook, que se vende uma vez, a newsletter gera receita recorrente: o assinante paga todo mês para receber seu conteúdo. Com 100 assinantes pagando R$ 19,90 por mês, você fatura quase R$ 2 mil mensais com um trabalho que se repete a cada edição.

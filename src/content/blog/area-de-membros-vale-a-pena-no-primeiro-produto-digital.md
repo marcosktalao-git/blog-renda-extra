@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-area-de-membros.jpg'
 tags: ["Produto Digital"]
 keywords: ["área de membros", "criar área de membros", "área de membros para curso", "plataforma de área de membros", "primeiro produto digital área de membros"]
-affiliate_cta:
-  title: "Crie seu primeiro produto digital"
-  description: "Plataforma completa com área de membros inclusa. Hospede, venda e entregue seu curso ou produto sem custo inicial."
-  buttonText: "Criar conta gratuita"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Quem cria o primeiro produto digital geralmente se pergunta: "Preciso de uma área de membros?" A resposta curta é: depende. A resposta longa é o que este artigo explica.

@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-lancamento-produto-digital.jpg'
 tags: ["Produto Digital"]
 keywords: ["lançamento de produto digital", "lançar produto digital", "pré-lançamento produto digital", "estratégia de lançamento digital", "como lançar curso online"]
-affiliate_cta:
-  title: "Crie e lance seu primeiro produto digital"
-  description: "Plataforma completa para hospedar, vender e entregar seu produto digital. Crie sua conta gratuita."
-  buttonText: "Criar conta gratuita"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Você criou o produto digital. Agora vem a parte que separa quem vende de quem só tem um arquivo no computador: o lançamento.

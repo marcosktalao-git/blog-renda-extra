@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-trafego-pago-afiliado.jpg'
 tags: ["Afiliados"]
 keywords: ["tráfego pago para afiliados", "anúncios para afiliado", "Facebook Ads afiliado", "Google Ads afiliado", "tráfego pago vale a pena afiliado"]
-affiliate_cta:
-  title: "Guia completo para começar como afiliado"
-  description: "Estratégias orgânicas e pagas para gerar vendas como afiliado, inclusive sem investimento inicial."
-  buttonText: "Quero começar como afiliado"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Afiliado com tráfego pago parece o atalho para o sucesso. Você paga para o Google ou Facebook mostrar seu link, as pessoas clicam e você ganha comissão. Simples demais para ser verdade. E geralmente é.

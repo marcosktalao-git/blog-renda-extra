@@ -6,11 +6,6 @@ updatedDate: 2026-07-06
 heroImage: '../../assets/hero-ebook.jpg'
 tags: ["Produto Digital"]
 keywords: ["como criar um ebook", "criar ebook do zero", "vender ebook pela internet", "como fazer um ebook para vender", "produto digital ebook"]
-affiliate_cta:
-  title: "Quer aprender a criar e vender produtos digitais do zero?"
-  description: "Acesse o treinamento completo com passo a passo para lançar seu primeiro produto digital."
-  buttonText: "Acessar o treinamento"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Ebook é um dos produtos digitais mais simples de criar e um dos mais vendidos no Brasil. Não precisa de gráfica, não precisa de estoque, não precisa de investimento.

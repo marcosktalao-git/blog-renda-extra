@@ -4,8 +4,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 // TODO: Inserir link real do Google Drive após upload do ebook
 const EBOOK_URL = 'https://drive.google.com/file/d/1WmSoS1pVDUGUX3mwJYSByAme1VrZ7jnf/view?usp=sharing';
 
-// TODO: Inserir link real de afiliado (Hotmart / Kiwify / Monetizze)
-const AFILIADO_URL = 'https://go.hotmart.com/D106311801Y?dp=1&src=hotmart-mestredotrafego-pg-obrigado';
 
 const proximosPassos = [
   {
@@ -89,38 +87,4 @@ const proximosPassos = [
     </div>
   </section>
 
-  <!-- ── BLOCO DE MONETIZAÇÃO ── -->
-  <section class="py-16 px-4">
-    <div class="mx-auto max-w-2xl">
-      <div class="rounded-xl border border-accent/20 bg-accent-subtle p-8 text-center">
-        <p class="text-accent text-sm font-medium mb-3 uppercase tracking-wide">
-          Passo seguinte
-        </p>
-        <h2 class="font-serif text-2xl font-semibold text-fg mb-4">
-          Quer acelerar seus resultados?
-        </h2>
-        <p class="text-muted leading-relaxed mb-8 max-w-lg mx-auto">
-          Conheça o método recomendado para quem quer construir uma renda online consistente, mesmo começando do zero e trabalhando em tempo parcial.
-        </p>
-
-        <!--
-          TODO: Substituir AFILIADO_URL pelo link real de afiliado.
-          Plataformas: Hotmart (https://hotmart.com), Kiwify (https://kiwify.com.br), Monetizze (https://monetizze.com.br)
-        -->
-        <a
-          href={AFILIADO_URL}
-          target="_blank"
-          rel="noopener noreferrer sponsored"
-          aria-label="Conhecer o treinamento recomendado para renda online"
-          class="inline-block rounded-lg bg-accent px-8 py-4 text-base font-semibold text-white transition-colors duration-200 hover:bg-accent-hover"
-        >
-          Conhecer o Treinamento
-        </a>
-
-        <p class="text-subtle text-xs mt-4">
-          * Link de afiliado. Posso receber comissão sem custo adicional para você.
-        </p>
-      </div>
-    </div>
-  </section>
 </BaseLayout>

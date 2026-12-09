@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-afiliado-sem-anuncios.jpg'
 tags: ["Afiliados"]
 keywords: ["ser afiliado sem gastar com anúncios", "marketing de afiliados orgânico", "divulgar produtos sem pagar", "afiliado iniciante", "tráfego orgânico afiliados"]
-affiliate_cta:
-  title: "Quer um passo a passo completo para começar como afiliado?"
-  description: "Treinamento na Hotmart que mostra como escolher produtos, criar conteúdo orgânico e fazer suas primeiras comissões — mesmo sem nunca ter feito isso antes."
-  buttonText: "Ver treinamento completo"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Afiliado que vende é aquele que coloca o produto na frente de quem precisa comprar. E para isso você não precisa pagar um centavo em anúncios.

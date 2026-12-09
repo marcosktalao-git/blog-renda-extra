@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-afiliado-de-nicho.jpg'
 tags: ["Afiliados"]
 keywords: ["afiliado de nicho", "marketing de afiliados nicho", "nichos para afiliados", "como escolher nicho de afiliado", "afiliado especialista vs generalista"]
-affiliate_cta:
-  title: "Guia completo para começar como afiliado"
-  description: "Roteiro completo com estratégias de nicho, divulgação e conversão para iniciantes."
-  buttonText: "Quero começar como afiliado"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 O afiliado iniciante geralmente comete o mesmo erro: entra em uma plataforma de afiliados, vê milhares de produtos disponíveis e escolhe "o que paga mais comissão" ou "o que está em alta". Divulga um curso de culinária hoje, um ebook de finanças amanhã e um aplicativo de produtividade depois de amanhã.

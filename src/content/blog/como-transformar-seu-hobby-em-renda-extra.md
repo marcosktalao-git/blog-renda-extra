@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-hobby-renda-extra.jpg'
 tags: ["Renda Extra"]
 keywords: ["transformar hobby em renda extra", "monetizar hobby", "ganhar dinheiro com hobby", "hobby que dá dinheiro", "como ganhar dinheiro com o que gosta"]
-affiliate_cta:
-  title: "Guia completo de renda extra online"
-  description: "Descubra as melhores formas de gerar renda extra sem sair de casa — inclusive a partir do que você já faz por prazer."
-  buttonText: "Quero minha renda extra"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Você tem um hobby: cozinhar, fotografar, escrever, fazer artesanato, tocar instrumento, costurar, treinar, desenhar. Passa horas fazendo isso por prazer, sem pensar em dinheiro.

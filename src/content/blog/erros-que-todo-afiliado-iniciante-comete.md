@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-erros-afiliado.jpg'
 tags: ["Afiliados"]
 keywords: ["erros que todo afiliado iniciante comete", "o que evitar como afiliado iniciante", "dicas para afiliado iniciante não desistir", "como ser afiliado de verdade e vender", "erros no marketing de afiliados"]
-affiliate_cta:
-  title: "Se você se identificou com alguma dessas armadilhas, não precisa descobrir tudo sozinho"
-  description: "Treinamento na Hotmart com o passo a passo exato para evitar cada uma delas e começar a vender como afiliado."
-  buttonText: "Ver treinamento completo"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Você começa animado. Escolhe um produto, pega o link, posta em alguns lugares. Nada acontece. Tenta outro produto. Outra plataforma. Outra estratégia. Trinta dias depois, você não vendeu nada, está frustrado e pensando que "marketing de afiliado não funciona".

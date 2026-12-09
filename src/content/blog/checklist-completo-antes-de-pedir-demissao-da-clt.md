@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-checklist-demissao.jpg'
 tags: ["Sair da CLT"]
 keywords: ["checklist antes de pedir demissão", "planejamento financeiro antes de sair do emprego", "reserva de emergência para pedir demissão", "o que saber antes de sair da CLT", "transição de carreira"]
-affiliate_cta:
-  title: "Seu checklist está quase completo — falta a renda extra?"
-  description: "Aprenda o método para construir tráfego e vendas online enquanto ainda está na CLT. Quando sua renda extra atingir a consistência, o checklist estará 100% verde."
-  buttonText: "Quero construir minha renda extra"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Você pensa em pedir demissão todo dia. O trânsito, o chefe, a reunião que poderia ser um e-mail, a sensação de que o tempo está passando e você não está construindo nada seu.

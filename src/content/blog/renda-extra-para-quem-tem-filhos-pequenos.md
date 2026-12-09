@@ -5,11 +5,6 @@ pubDate: 2026-05-24
 heroImage: '../../assets/hero-filhos-pequenos.jpg'
 tags: ["Renda Extra"]
 keywords: ["renda extra para quem tem filhos pequenos", "renda extra para mães", "como ganhar dinheiro com filhos em casa", "renda extra para pais CLT", "trabalhar em casa com filhos"]
-affiliate_cta:
-  title: "Quer um plano de renda extra que cabe na sua rotina?"
-  description: "Método completo para quem tem pouco tempo e quer construir uma segunda renda sem abrir mão da família."
-  buttonText: "Quero conhecer o método"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 Ter filhos pequenos e querer uma [renda extra](/blog/renda-extra-online-o-que-funciona-de-verdade) não é contradição — é uma das motivações mais fortes que existem. O problema é que a maioria das estratégias que circulam na internet ignora completamente a realidade de quem tem criança em casa.

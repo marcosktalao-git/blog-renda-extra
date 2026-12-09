@@ -5,11 +5,6 @@ pubDate: 2026-05-17
 heroImage: '../../assets/hero-pinterest-renda.jpg'
 tags: ["Renda Extra"]
 keywords: ["pinterest para renda extra", "como usar pinterest para ganhar dinheiro", "pinterest afiliados", "renda extra sem aparecer", "pinterest marketing digital"]
-affiliate_cta:
-  title: "Quer um método completo para gerar renda extra sem aparecer?"
-  description: "Acesse o guia passo a passo para começar no digital sendo CLT, sem precisar mostrar o rosto."
-  buttonText: "Quero o método completo"
-  url: "https://go.hotmart.com/D106311801Y?dp=1"
 ---
 
 O Pinterest é uma das poucas plataformas onde você pode gerar tráfego e comissões de afiliado sem aparecer em vídeo, sem gravar stories e sem construir uma audiência do zero.
