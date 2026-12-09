@@ -1,6 +1,6 @@
 ---
 title: "Como criar um curso online do zero para vender"
-description: "Aprenda a criar seu primeiro curso online do zero: da escolha do tema à primeira venda. Guia prático para CLT sem experiência em vídeo, edição ou equipamento."
+description: "Aprenda a criar seu primeiro curso online do zero: da escolha do tema à primeira venda. Guia prático para CLT sem experiência em vídeo."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-curso-online.jpg'

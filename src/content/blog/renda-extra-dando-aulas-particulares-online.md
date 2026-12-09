@@ -1,6 +1,6 @@
 ---
-title: "Renda extra dando aulas particulares online: guia prático para CLT começar já"
-description: "Descubra como qualquer CLT pode ganhar renda extra dando aulas particulares online sobre o que já sabe fazer — sem diploma, sem aparecer e começando ainda este fim de semana."
+title: "Renda extra dando aulas particulares online: guia prático"
+description: "Descubra como ganhar renda extra dando aulas particulares online sobre o que você já sabe fazer, sem diploma e sem aparecer."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-aulas-particulares.jpg'

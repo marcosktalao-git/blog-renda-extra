@@ -1,5 +1,5 @@
 ---
-title: "Renda extra vendendo fotos em banco de imagens: guia completo"
+title: "Renda extra vendendo fotos em banco de imagens"
 description: "Guia completo de renda extra vendendo fotos em bancos de imagens: melhores sites, fotos que vendem mais e quanto dá para ganhar."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07

@@ -1,5 +1,5 @@
 ---
-title: "YouTube para afiliados sem aparecer o rosto: estratégia que funciona"
+title: "YouTube para afiliados sem aparecer o rosto"
 description: "Guia completo para usar o YouTube como afiliado sem mostrar o rosto: tipos de canal, equipamento mínimo e como converter views em vendas."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07

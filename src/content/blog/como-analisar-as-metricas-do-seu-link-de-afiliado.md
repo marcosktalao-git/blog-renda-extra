@@ -1,5 +1,5 @@
 ---
-title: "Como analisar as métricas do seu link de afiliado para vender mais"
+title: "Como analisar as métricas do seu link de afiliado"
 description: "Aprenda a analisar as métricas dos seus links de afiliado: cliques, conversão, taxa de rejeição e como usar esses dados para vender mais."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07

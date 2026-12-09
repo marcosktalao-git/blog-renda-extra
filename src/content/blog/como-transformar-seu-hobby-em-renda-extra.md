@@ -1,6 +1,6 @@
 ---
-title: "Como transformar seu hobby em renda extra sem virar obrigação"
-description: "Aprenda como transformar seu hobby em renda extra sem destruir o prazer de fazer o que você ama. Guia prático para CLT que quer ganhar dinheiro com o que gosta."
+title: "Como transformar seu hobby em renda extra"
+description: "Aprenda como transformar seu hobby em renda extra sem destruir o prazer de fazer o que você ama. Guia prático para CLT."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-hobby-renda-extra.jpg'

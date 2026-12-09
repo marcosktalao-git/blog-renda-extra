@@ -57,7 +57,7 @@ Cada canal tem vantagens diferentes:
 
 A escolha do canal depende também do seu perfil. Se você gosta de escrever, o blog é o caminho natural. Se prefere criar imagens, o Pinterest rende mais. Se tem facilidade com vídeo, o YouTube pode ser seu trampolim. O melhor canal é aquele que você consegue manter por 90 dias sem parar.
 
-Para quem está começando com pouco tempo (1 a 2 horas por dia), a combinação mais eficiente é Pinterest + blog, porque o conteúdo do blog alimenta os pins e vice-versa. Veja a [estratégia de conteúdo para afiliados](/blog/estrategia-de-conteudo-para-afiliados) para montar seu plano.
+Para quem está começando com pouco tempo (1 a 2 horas por dia), a combinação mais eficiente é Pinterest + blog, porque o conteúdo do blog alimenta os pins e vice-versa. Veja a [estratégia de conteúdo para afiliados](/blog/como-ser-afiliado-sem-gastar-com-anuncios) para montar seu plano.
 
 ## Exemplo prático: a trajetória do Ricardo
 
@@ -111,4 +111,4 @@ O segredo não é o produto certo ou o canal certo. É continuar quando os prime
 
 Se você está começando agora, defina uma meta pequena para os primeiros 90 dias: publicar 10 artigos no blog e 100 pins no Pinterest. Não meça o resultado pelo dinheiro nos primeiros 60 dias — meça pela consistência. O dinheiro vem depois.
 
-Se você quer entender melhor o modelo antes de começar, leia [o que é marketing de afiliado](/blog/o-que-e-marketing-afiliado) e veja se esse caminho faz sentido para você.
+Se você quer entender melhor o modelo antes de começar, leia [o que é marketing de afiliado](/blog/marketing-afiliados-para-iniciantes) e veja se esse caminho faz sentido para você.

@@ -1,5 +1,5 @@
 ---
-title: "Erros que todo afiliado iniciante comete (e por que 90% desiste antes do primeiro resultado)"
+title: "Erros que todo afiliado iniciante comete"
 description: "90% dos afiliados desistem antes do primeiro resultado. Não é falta de talento — é cair em 4 armadilhas mentais. Descubra quais são e como quebrá-las."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07

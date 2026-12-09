@@ -1,6 +1,6 @@
 ---
-title: "Como ser afiliado sem gastar com anúncios: 5 estratégias orgânicas que funcionam"
-description: "Ser afiliado sem gastar com anúncios é possível. Descubra 5 estratégias orgânicas que qualquer CLT pode começar hoje mesmo, sem investir R$ 1 em tráfego pago."
+title: "Como ser afiliado sem gastar com anúncios: 5 estratégias"
+description: "Ser afiliado sem gastar com anúncios é possível. Descubra 5 estratégias orgânicas que qualquer CLT pode começar hoje, sem tráfego pago."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-afiliado-sem-anuncios.jpg'

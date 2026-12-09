@@ -1,6 +1,6 @@
 ---
-title: "Home office ou negócio próprio: qual escolher para sua renda extra?"
-description: "Home office CLT ou negócio próprio: qual gera mais renda extra? Compare prós e contras de cada modelo e descubra qual encaixa melhor no seu momento de vida."
+title: "Home office ou negócio próprio: qual escolher?"
+description: "Home office CLT ou negócio próprio: qual gera mais renda extra? Compare prós e contras de cada modelo e veja qual encaixa no seu momento."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-home-office-negocio-proprio.jpg'

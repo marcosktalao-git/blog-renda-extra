@@ -1,5 +1,5 @@
 ---
-title: "Como divulgar produtos de afiliado no WhatsApp sem irritar os contatos"
+title: "Como divulgar produtos de afiliado no WhatsApp sem spam"
 description: "Aprenda como usar o WhatsApp para divulgar produtos como afiliado de forma natural, sem spam e sem perder contatos. Estratégia prática para iniciantes."
 pubDate: 2026-06-21
 heroImage: '../../assets/hero-whatsapp-afiliado.jpg'

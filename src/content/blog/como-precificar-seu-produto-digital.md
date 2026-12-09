@@ -1,6 +1,6 @@
 ---
-title: "Como precificar seu produto digital e não deixar dinheiro na mesa"
-description: "Aprenda como definir o preço certo para seu produto digital, evitar os erros mais comuns de precificação e maximizar seu faturamento sem afastar compradores."
+title: "Como precificar seu produto digital"
+description: "Aprenda como definir o preço certo para seu produto digital, evitar os erros mais comuns de precificação e não afastar compradores."
 pubDate: 2026-06-14
 heroImage: '../../assets/hero-precificacao.jpg'
 tags: ["Produto Digital"]

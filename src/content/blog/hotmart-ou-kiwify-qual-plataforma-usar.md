@@ -1,5 +1,5 @@
 ---
-title: "Hotmart ou Kiwify: qual plataforma usar para vender seu primeiro produto digital"
+title: "Hotmart ou Kiwify: qual plataforma usar para vender"
 description: "Comparação direta entre Hotmart e Kiwify para quem vai vender o primeiro produto digital. Veja taxas, facilidade de uso e qual escolher para começar."
 pubDate: 2026-04-12
 updatedDate: 2026-07-06

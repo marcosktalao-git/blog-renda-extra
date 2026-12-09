@@ -1,6 +1,6 @@
 ---
-title: "LinkedIn para renda extra: como ganhar dinheiro sem precisar de um novo emprego"
-description: "Descubra como usar o LinkedIn para gerar renda extra sendo CLT. Estratégias práticas de monetização, marketing de afiliado e consultoria sem precisar trocar de emprego."
+title: "LinkedIn para renda extra: como ganhar dinheiro"
+description: "Descubra como usar o LinkedIn para gerar renda extra sendo CLT: monetização, marketing de afiliado e consultoria sem trocar de emprego."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-linkedin-renda.jpg'

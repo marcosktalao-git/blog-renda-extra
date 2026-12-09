@@ -1,6 +1,6 @@
 ---
 title: "Como organizar as finanças antes de sair da CLT"
-description: "Guia prático para organizar sua vida financeira antes de pedir demissão. Saiba o que cortar, o que guardar e como se preparar para a transição com segurança."
+description: "Guia prático para organizar sua vida financeira antes de pedir demissão: o que cortar, o que guardar e como se preparar para a transição."
 pubDate: 2026-07-12
 heroImage: '../../assets/hero-financas-clt.jpg'
 tags: ["Sair da CLT"]

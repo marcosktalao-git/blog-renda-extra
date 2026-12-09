@@ -1,5 +1,5 @@
 ---
-title: "Como ganhar dinheiro extra no fim de semana trabalhando de casa"
+title: "Como ganhar dinheiro extra no fim de semana"
 description: "Descubra formas reais de ganhar dinheiro extra no fim de semana sem sair de casa — estratégias práticas para quem tem família e pouco tempo livre."
 pubDate: 2026-03-22
 updatedDate: 2026-07-06

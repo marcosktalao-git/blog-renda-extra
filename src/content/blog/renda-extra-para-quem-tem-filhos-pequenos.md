@@ -1,6 +1,6 @@
 ---
-title: "Renda extra para quem tem filhos pequenos: o que funciona na prática"
-description: "Estratégias reais de renda extra para pais e mães com filhos pequenos que trabalham de CLT e têm pouco tempo disponível. Sem enrolação e sem promessas vazias."
+title: "Renda extra para quem tem filhos pequenos: o que funciona"
+description: "Estratégias de renda extra para pais e mães com filhos pequenos que trabalham de CLT e têm pouco tempo. Sem enrolação e sem promessas vazias."
 pubDate: 2026-05-24
 heroImage: '../../assets/hero-filhos-pequenos.jpg'
 tags: ["Renda Extra"]

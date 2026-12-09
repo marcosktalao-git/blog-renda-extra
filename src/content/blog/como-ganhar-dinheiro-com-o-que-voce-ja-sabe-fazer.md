@@ -1,6 +1,6 @@
 ---
 title: "Como ganhar dinheiro com o que você já sabe fazer"
-description: "Descubra como transformar habilidades que você já tem em uma fonte de renda extra online, sem precisar aprender nada novo ou investir dinheiro para começar."
+description: "Descubra como transformar habilidades que você já tem em uma fonte de renda extra online, sem precisar investir dinheiro para começar."
 pubDate: 2026-05-31
 heroImage: '../../assets/hero-habilidade-dinheiro.jpg'
 tags: ["Renda Extra"]

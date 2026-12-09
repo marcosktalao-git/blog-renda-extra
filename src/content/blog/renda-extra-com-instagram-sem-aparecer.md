@@ -1,6 +1,6 @@
 ---
-title: "Renda extra com Instagram sem aparecer: guia prático para CLT"
-description: "Aprenda como fazer renda extra no Instagram sem aparecer em fotos, vídeos ou stories. Estratégia prática para CLT com família que quer ganhar dinheiro sem se expor."
+title: "Renda extra com Instagram sem aparecer: guia prático"
+description: "Aprenda a fazer renda extra no Instagram sem aparecer em fotos, vídeos ou stories. Estratégia prática para CLT com família."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-instagram-sem-rosto.jpg'

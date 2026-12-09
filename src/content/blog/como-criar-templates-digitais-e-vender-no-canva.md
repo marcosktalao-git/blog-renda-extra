@@ -1,6 +1,6 @@
 ---
-title: "Como criar templates digitais e vender no Canva: o produto mais simples para sua primeira renda extra"
-description: "Aprenda como criar templates digitais no Canva para vender — currículos, planners, cardápios e posts. Produto digital que qualquer CLT cria em 2 horas sem saber design."
+title: "Como criar templates digitais e vender no Canva"
+description: "Aprenda a criar templates digitais no Canva para vender: currículos, planners, cardápios e posts, sem precisar saber design."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-templates-canva.jpg'

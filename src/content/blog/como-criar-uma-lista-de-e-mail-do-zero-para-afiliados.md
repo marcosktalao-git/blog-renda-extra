@@ -1,6 +1,6 @@
 ---
 title: "Como criar uma lista de e-mail do zero para afiliados"
-description: "Crie sua lista de e-mail do zero para divulgar produtos como afiliado. Ferramentas gratuitas, isca digital e estratégias para converter inscritos em vendas."
+description: "Crie sua lista de e-mail do zero para divulgar produtos como afiliado: ferramentas gratuitas, isca digital e como converter inscritos."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-lista-email.jpg'

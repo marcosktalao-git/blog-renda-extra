@@ -1,5 +1,5 @@
 ---
-title: "Erros que matam a venda do seu primeiro produto digital (e como evitar)"
+title: "Erros que matam a venda do seu primeiro produto digital"
 description: "Os 7 erros que impedem a venda do seu primeiro produto digital. Aprenda com equívocos reais, veja um exemplo prático e saiba como evitar cada um."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07

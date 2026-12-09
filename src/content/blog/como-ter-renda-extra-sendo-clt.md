@@ -1,12 +1,10 @@
 ---
-title: 'Como ter renda extra sendo CLT: guia realista para quem tem família e pouco tempo'
+title: "Como ter renda extra sendo CLT: guia realista"
 description: 'Estratégias comprovadas de renda extra para quem trabalha de carteira assinada, tem família e não quer aparecer na internet — sem investimento inicial.'
 pubDate: '2026-06-11'
 heroImage: '../../assets/hero-clt-guia.jpg'
 tags:
   - Renda Extra
-  - CLT
-  - Família
 keywords:
   - como ter renda extra sendo CLT
   - renda extra sem aparecer

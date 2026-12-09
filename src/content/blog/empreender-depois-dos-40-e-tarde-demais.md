@@ -1,6 +1,6 @@
 ---
 title: "Empreender depois dos 40: é tarde demais?"
-description: "Empreender depois dos 40 não é tarde demais. Veja por que a maturidade é vantagem competitiva e como começar seu negócio com segurança mesmo tendo família e CLT."
+description: "Empreender depois dos 40 não é tarde demais. Veja por que a maturidade ajuda e como começar seu negócio mesmo tendo família e CLT."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-empreender-depois-dos-40.jpg'

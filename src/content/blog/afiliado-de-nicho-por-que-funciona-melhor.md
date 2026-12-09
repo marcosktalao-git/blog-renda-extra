@@ -1,5 +1,5 @@
 ---
-title: "Afiliado de nicho: por que funciona melhor que divulgar de tudo"
+title: "Afiliado de nicho: por que funciona melhor"
 description: "Afiliado de nicho vende mais que afiliado genérico. Entenda por que a especialização dobra suas chances de comissão e como encontrar o nicho ideal."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07

@@ -1,5 +1,5 @@
 ---
-title: "Quanto você precisa ganhar por mês para sair da CLT com segurança"
+title: "Quanto precisa ganhar para sair da CLT com segurança"
 description: "Descubra o número real que você precisa atingir antes de pedir demissão, como calcular sua reserva e quando é seguro largar o emprego de carteira assinada."
 pubDate: 2026-05-03
 heroImage: '../../assets/hero-sair-clt.jpg'

@@ -1,6 +1,6 @@
 ---
-title: "Checklist completo antes de pedir demissão da CLT: as 4 etapas para sair com segurança"
-description: "Checklist completo antes de pedir demissão da CLT: confira as 4 etapas — financeira, emocional, profissional e jurídica — para sair do emprego sem arrependimento."
+title: "Checklist completo antes de pedir demissão da CLT"
+description: "Confira as 4 etapas antes de pedir demissão da CLT: financeira, emocional, profissional e jurídica, para sair do emprego com segurança."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-checklist-demissao.jpg'

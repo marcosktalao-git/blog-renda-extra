@@ -1,6 +1,6 @@
 ---
-title: "Renda extra na aposentadoria: por onde começar depois dos 60 sem complicação"
-description: "Aposentado e quer complementar a renda sem sair de casa? Veja por onde começar depois dos 60, usando o que você já sabe fazer — sem aparecer em vídeo e sem conhecimento técnico."
+title: "Renda extra na aposentadoria: por onde começar depois dos 60"
+description: "Aposentado e quer complementar a renda sem sair de casa? Veja por onde começar usando o que você já sabe fazer, sem aparecer em vídeo."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-renda-extra-aposentado.jpg'

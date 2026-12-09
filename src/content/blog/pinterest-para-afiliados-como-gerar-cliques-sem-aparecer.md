@@ -1,6 +1,6 @@
 ---
 title: "Pinterest para afiliados: como gerar cliques sem aparecer"
-description: "Aprenda como usar o Pinterest para gerar cliques em links de afiliado de forma consistente, sem precisar aparecer em vídeo, gravar stories ou ter seguidores."
+description: "Aprenda a usar o Pinterest para gerar cliques em links de afiliado, sem precisar aparecer em vídeo, gravar stories ou ter seguidores."
 pubDate: 2026-06-28
 heroImage: '../../assets/hero-pinterest-afiliado.jpg'
 tags: ["Afiliados"]

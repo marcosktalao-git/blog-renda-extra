@@ -1,5 +1,5 @@
 ---
-title: "Renda extra online: o que funciona de verdade para quem tem pouco tempo"
+title: "Renda extra online: o que funciona de verdade"
 description: "Chega de tentar tudo sem resultado. Veja o que realmente funciona para gerar renda extra online sendo CLT, com pouco tempo e sem precisar aparecer."
 pubDate: 2026-03-29
 updatedDate: 2026-07-06

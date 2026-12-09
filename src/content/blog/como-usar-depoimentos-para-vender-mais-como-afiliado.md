@@ -1,6 +1,6 @@
 ---
 title: "Como usar depoimentos para vender mais como afiliado"
-description: "Guia prático de como usar depoimentos e prova social para vender mais como afiliado: como conseguir, onde colocar e como transformar depoimentos em conversão."
+description: "Como usar depoimentos e prova social para vender mais como afiliado: como conseguir, onde colocar e como transformar em conversão."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
 heroImage: '../../assets/hero-depoimentos-afiliado.jpg'

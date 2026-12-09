@@ -1,5 +1,5 @@
 ---
-title: "Como calcular sua reserva de emergência para sair da CLT (sem esquecer o que você perde)"
+title: "Como calcular sua reserva de emergência para sair da CLT"
 description: "Aprenda o cálculo real da reserva de emergência para sair da CLT. Inclua os benefícios perdidos e evite o erro que faz 40% voltarem ao mercado em 1 ano."
 pubDate: 2026-07-07
 updatedDate: 2026-07-07
