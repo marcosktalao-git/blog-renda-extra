@@ -63,6 +63,18 @@ import { SITE_TITLE } from '../consts';
 						placeholder="Como posso ajudar?"
 					></textarea>
 				</div>
+				<div class="flex items-start gap-3">
+					<input
+						type="checkbox"
+						id="privacidade"
+						name="privacidade"
+						required
+						class="mt-1 h-4 w-4 rounded border border-border bg-bg-elevated text-accent focus:border-accent"
+					/>
+					<label for="privacidade" class="text-sm text-muted">
+						Li e concordo com a <a href="/politica-de-privacidade/" target="_blank" rel="noopener" class="text-accent underline">Política de Privacidade</a>.
+					</label>
+				</div>
 				<button
 					type="submit"
 					class="rounded-lg bg-accent px-6 py-3 text-sm font-semibold text-bg transition-colors hover:bg-accent-hover"

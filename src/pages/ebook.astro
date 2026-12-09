@@ -166,6 +166,18 @@ const bookSchema = {
             />
             <p id="email-error" class="mt-1.5 text-sm text-red-400 hidden">Email inválido.</p>
           </div>
+          <div class="flex items-start gap-3">
+            <input
+              id="privacidade"
+              name="privacidade"
+              type="checkbox"
+              required
+              class="mt-1 h-4 w-4 rounded border border-border bg-bg text-accent focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent transition-colors duration-200"
+            />
+            <label for="privacidade" class="text-sm text-muted">
+              Li e concordo com a <a href="/politica-de-privacidade/" target="_blank" rel="noopener" class="text-accent underline">Política de Privacidade</a> e autorizo o uso do meu e-mail para liberar o ebook.
+            </label>
+          </div>
           <button
             type="submit"
             id="submit-btn"
