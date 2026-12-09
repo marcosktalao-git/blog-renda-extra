@@ -4,9 +4,10 @@ import type { CollectionEntry } from 'astro:content';
 import AdSenseSlot from '../components/AdSenseSlot.astro';
 import AffiliateCTA from '../components/AffiliateCTA.astro';
 import EbookBanner from '../components/EbookBanner.astro';
+import AvisoEducativo from '../components/AvisoEducativo.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import BaseLayout from './BaseLayout.astro';
-import { SITE_TITLE, SITE_AUTHOR, tagToSlug } from '../consts';
+import { SITE_TITLE, SITE_AUTHOR, tagToSlug, AVISO_EDUCATIVO_SLUGS } from '../consts';
 
 interface Props extends CollectionEntry<'blog'>['data'] {
 	slug: string;
@@ -81,6 +82,14 @@ const breadcrumbs = [
 				}
 			</div>
 		</header>
+
+		{
+			AVISO_EDUCATIVO_SLUGS.includes(slug) && (
+				<div class="mx-auto mt-10 max-w-3xl">
+					<AvisoEducativo />
+				</div>
+			)
+		}
 
 		{
 			heroImage && (
