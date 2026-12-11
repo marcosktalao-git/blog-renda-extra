@@ -130,4 +130,4 @@ O único investimento que você precisa fazer como afiliado é tempo. Não é di
 
 Cada estratégia orgânica apresentada aqui funciona. Nenhuma é superior às outras — o que define o resultado é sua consistência no canal que faz sentido para você.
 
-Escolha um canal, um produto e comece hoje. Em 30 dias você terá dados para decidir se continua ou ajusta a rota. O que não funciona é esperar o momento perfeito para começar. Quer um passo a passo completo para começar como afiliado sem investir nada? Este treinamento na Hotmart mostra exatamente como escolher produtos, criar conteúdo orgânico e fazer suas primeiras comissões.
+Escolha um canal, um produto e comece hoje. Em 30 dias você terá dados para decidir se continua ou ajusta a rota. O que não funciona é esperar o momento perfeito para começar.

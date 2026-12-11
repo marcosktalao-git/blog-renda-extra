@@ -128,4 +128,4 @@ A armadilha do produto perfeito, a síndrome do lançador de links, o efeito ber
 
 O que separa o afiliado que desiste do afiliado que vive disso não é talento, sorte ou investimento. É consistência para continuar quando o resultado demora. E ele sempre demora mais do que a gente gostaria.
 
-Se você se identificou com alguma dessas armadilhas, não precisa descobrir tudo sozinho. Este treinamento na Hotmart mostra o passo a passo exato para evitar cada uma delas e começar a vender como afiliado.
+Se você se identificou com alguma dessas armadilhas, não precisa descobrir tudo sozinho. O [guia de marketing de afiliados para iniciantes](/blog/marketing-afiliados-para-iniciantes) mostra por onde começar.

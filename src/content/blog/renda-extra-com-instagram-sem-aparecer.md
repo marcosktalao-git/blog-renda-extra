@@ -176,4 +176,4 @@ O Instagram não precisa do seu rosto — precisa da sua estratégia. Você pode
 
 O Instagram é uma vitrine ativa. Diferente do blog, onde o conteúdo é encontrado por busca, aqui o conteúdo vai até as pessoas. Use isso a seu favor: produza conteúdo útil de forma consistente, direcione para o link certo e repita o processo.
 
-Quer um passo a passo completo para começar sua renda extra como afiliado — incluindo qual produto escolher, como divulgar e quanto esperar ganhar? Acesse o guia completo e comece ainda hoje.
+Quer um passo a passo para começar como afiliado? Leia o [guia de marketing de afiliados para iniciantes](/blog/marketing-afiliados-para-iniciantes).
