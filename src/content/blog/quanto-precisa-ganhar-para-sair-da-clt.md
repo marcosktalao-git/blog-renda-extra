@@ -5,11 +5,6 @@ pubDate: 2026-05-03
 heroImage: '../../assets/hero-sair-clt.jpg'
 tags: ["Sair da CLT"]
 keywords: ["quanto precisa ganhar para sair da clt", "quando largar o emprego", "sair da clt com segurança", "quanto ter de reserva para sair da clt", "largar emprego para empreender"]
-affiliate_cta:
-  title: "Quer montar sua renda extra antes de sair da CLT?"
-  description: "Acesse o método completo para construir renda online sendo CLT e dar o salto com segurança."
-  buttonText: "Quero sair da CLT com segurança"
-  url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---
 
 Sair da CLT sem planejamento é um dos erros mais comuns de quem começa a ter resultado no digital. A empolgação fala mais alto e a decisão vem antes da hora.

@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-aulas-particulares.jpg'
 tags: ["Renda Extra"]
 keywords: ["renda extra dando aulas particulares online", "como dar aula online e ganhar dinheiro", "plataformas para dar aulas online", "aulas particulares online", "dar aula pela internet"]
-affiliate_cta:
-  title: "Quer montar sua estrutura de aulas particulares online em 1 hora?"
-  description: "Crie uma conta gratuita na Kiwify, cadastre seu pacote de aulas e comece a vender hoje mesmo — você só paga quando o aluno comprar."
-  buttonText: "Criar conta gratuita na Kiwify"
-  url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---
 
 Você não precisa ser professor formado para dar aulas particulares online. Precisa saber fazer algo que outras pessoas querem aprender — e isso você já faz todo dia no seu trabalho ou na sua vida.

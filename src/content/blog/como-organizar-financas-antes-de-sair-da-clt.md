@@ -5,11 +5,6 @@ pubDate: 2026-07-12
 heroImage: '../../assets/hero-financas-clt.jpg'
 tags: ["Sair da CLT"]
 keywords: ["como organizar finanças antes de sair da clt", "planejamento financeiro para sair do emprego", "preparação financeira demissão", "organizar dinheiro antes de empreender", "finanças para quem quer sair da clt"]
-affiliate_cta:
-  title: "Quer construir sua renda extra antes de sair da CLT?"
-  description: "Acesse o método completo para criar renda online sendo CLT e dar o salto com segurança financeira."
-  buttonText: "Quero me preparar financeiramente"
-  url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---
 
 Sair da CLT sem a vida financeira organizada é um dos erros mais caros que alguém pode cometer. Não porque empreender seja arriscado — mas porque a falta de planejamento transforma um risco calculado em um salto no escuro.

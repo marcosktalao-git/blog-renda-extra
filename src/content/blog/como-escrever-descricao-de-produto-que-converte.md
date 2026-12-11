@@ -5,11 +5,6 @@ pubDate: 2026-07-05
 heroImage: '../../assets/hero-descricao-produto.jpg'
 tags: ["Afiliados"]
 keywords: ["como escrever descrição de produto", "descrição de produto que vende", "copywriting para afiliados", "como descrever produto digital", "texto de venda produto digital"]
-affiliate_cta:
-  title: "Quer aprender a vender produtos digitais com as palavras certas?"
-  description: "Acesse o treinamento completo para afiliados e aprenda a criar conteúdo que converte."
-  buttonText: "Quero aprender copywriting"
-  url: "https://cakto.app/3RtKUai/?affiliate=Je2BWvVc"
 ---
 
 A descrição de um produto digital é o vendedor silencioso que trabalha enquanto você dorme. Uma descrição mal escrita desperdiça tráfego. Uma bem escrita transforma visitantes em compradores sem que você precise estar presente.

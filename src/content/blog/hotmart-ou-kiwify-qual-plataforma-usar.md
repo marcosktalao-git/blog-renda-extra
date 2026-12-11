@@ -6,11 +6,6 @@ updatedDate: 2026-07-06
 heroImage: '../../assets/hero-plataforma.jpg'
 tags: ["Produto Digital"]
 keywords: ["hotmart ou kiwify", "diferença hotmart kiwify", "melhor plataforma produto digital", "hotmart vs kiwify", "onde vender produto digital no brasil"]
-affiliate_cta:
-  title: "Pronto para vender seu primeiro produto digital?"
-  description: "Acesse o passo a passo completo para criar e lançar seu produto na Kiwify ou Hotmart."
-  buttonText: "Ver o passo a passo"
-  url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---
 
 Hotmart ou Kiwify — essa é uma das dúvidas mais comuns de quem vai vender o primeiro produto digital.

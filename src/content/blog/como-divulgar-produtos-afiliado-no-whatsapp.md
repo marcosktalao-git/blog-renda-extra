@@ -6,9 +6,9 @@ heroImage: '../../assets/hero-whatsapp-afiliado.jpg'
 tags: ["Afiliados"]
 keywords: ["como divulgar produto afiliado no whatsapp", "whatsapp para afiliados", "vender pelo whatsapp sem spam", "afiliado whatsapp estratégia", "como usar whatsapp para ganhar dinheiro"]
 affiliate_cta:
-  title: "Quer aprender a divulgar produtos como afiliado do jeito certo?"
-  description: "Acesse o treinamento completo para afiliados iniciantes e comece a gerar comissões."
-  buttonText: "Quero começar como afiliado"
+  title: "Comunidade indicada: Comunidade VSA"
+  description: "Comunidade paga, vendida na Cakto, sobre como ganhar dinheiro como afiliado online. Link de afiliado: posso receber comissão, sem custo extra para você."
+  buttonText: "Ver a Comunidade VSA na Cakto"
   url: "https://cakto.app/3RtKUai/?affiliate=Je2BWvVc"
 ---
 

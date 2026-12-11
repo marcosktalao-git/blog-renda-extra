@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-curso-online.jpg'
 tags: ["Produto Digital"]
 keywords: ["como criar curso online", "plataforma de cursos online", "criar conteúdo digital", "ferramentas para criar curso online", "monetizar conhecimento"]
-affiliate_cta:
-  title: "Crie seu curso online na Kiwify"
-  description: "Plataforma completa para hospedar, vender e entregar seu curso. Você só paga quando vender."
-  buttonText: "Criar conta gratuita"
-  url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---
 
 Curso online é um dos produtos digitais mais procurados e melhor pagos do mercado brasileiro. E engana-se quem pensa que precisa de câmera profissional, estúdio ou saber editar vídeo como um youtuber.

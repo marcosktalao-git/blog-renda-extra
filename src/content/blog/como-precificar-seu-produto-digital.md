@@ -5,11 +5,6 @@ pubDate: 2026-06-14
 heroImage: '../../assets/hero-precificacao.jpg'
 tags: ["Produto Digital"]
 keywords: ["como precificar produto digital", "preço para ebook", "quanto cobrar por curso online", "precificação produto digital", "definir preço infoproduto"]
-affiliate_cta:
-  title: "Quer lançar seu produto digital com a estratégia certa?"
-  description: "Acesse o método completo para criar, precificar e vender seu primeiro produto digital."
-  buttonText: "Quero lançar meu produto"
-  url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---
 
 Cobrar pouco demais é tão prejudicial quanto cobrar demais. Produto com preço muito baixo gera desconfiança, atrai compradores problemáticos e não sustenta o negócio. Produto com preço muito alto trava as vendas antes mesmo de o público conhecer o conteúdo.

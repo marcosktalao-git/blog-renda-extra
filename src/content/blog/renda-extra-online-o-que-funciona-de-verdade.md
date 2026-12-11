@@ -7,9 +7,9 @@ heroImage: '../../assets/hero-renda-online.jpg'
 tags: ["Renda Extra"]
 keywords: ["renda extra online", "o que funciona para renda extra", "renda extra para quem tem pouco tempo", "renda extra CLT", "como ganhar dinheiro online de verdade"]
 affiliate_cta:
-  title: "Quer começar sua renda extra com um método testado?"
-  description: "Acesse o treinamento completo para quem quer resultados reais no digital."
-  buttonText: "Quero começar agora"
+  title: "Curso indicado: Sua Primeira Venda"
+  description: "Curso pago, vendido na Kiwify, sobre como ganhar dinheiro como afiliado online. Link de afiliado: posso receber comissão, sem custo extra para você."
+  buttonText: "Ver o curso na Kiwify"
   url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---
 

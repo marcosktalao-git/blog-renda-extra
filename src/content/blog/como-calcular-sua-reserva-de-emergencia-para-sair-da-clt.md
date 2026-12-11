@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-reserva-emergencia.jpg'
 tags: ["Sair da CLT"]
 keywords: ["calcular reserva de emergência para sair da CLT", "como calcular reserva financeira", "quanto guardar antes de sair do emprego", "planejamento financeiro para sair da CLT", "custo real dos benefícios CLT perdidos"]
-affiliate_cta:
-  title: "Quer uma planilha pronta para calcular sua reserva de emergência?"
-  description: "Baixe o método completo com calculadora automática de reserva e planejamento financeiro para sair da CLT com segurança."
-  buttonText: "Quero calcular minha reserva agora"
-  url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---
 
 Conheci o Marcelo, 41 anos, técnico de manutenção. Ele calculou a reserva de emergência em R$ 24 mil — seis meses do salário líquido de R$ 4 mil. Pediu demissão, abriu o próprio negócio. Em quatro meses o dinheiro tinha acabado. Ele voltou para a CLT ganhando menos do que antes.

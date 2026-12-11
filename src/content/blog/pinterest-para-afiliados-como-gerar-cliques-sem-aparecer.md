@@ -6,9 +6,9 @@ heroImage: '../../assets/hero-pinterest-afiliado.jpg'
 tags: ["Afiliados"]
 keywords: ["pinterest para afiliados", "como gerar cliques no pinterest", "afiliado sem aparecer pinterest", "pinterest marketing afiliados", "como usar pinterest para vender como afiliado"]
 affiliate_cta:
-  title: "Quer começar a gerar comissões como afiliado sem aparecer?"
-  description: "Acesse o treinamento completo para afiliados iniciantes e aprenda a gerar renda de forma anônima."
-  buttonText: "Quero começar agora"
+  title: "Comunidade indicada: Comunidade VSA"
+  description: "Comunidade paga, vendida na Cakto, sobre como ganhar dinheiro como afiliado online. Link de afiliado: posso receber comissão, sem custo extra para você."
+  buttonText: "Ver a Comunidade VSA na Cakto"
   url: "https://cakto.app/3RtKUai/?affiliate=Je2BWvVc"
 ---
 

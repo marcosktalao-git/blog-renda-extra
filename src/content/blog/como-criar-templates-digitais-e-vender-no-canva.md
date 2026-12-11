@@ -6,11 +6,6 @@ updatedDate: 2026-07-07
 heroImage: '../../assets/hero-templates-canva.jpg'
 tags: ["Produto Digital"]
 keywords: ["criar templates digitais no Canva", "templates Canva para vender", "criar design digital para vender", "vender templates online", "produtos digitais Canva"]
-affiliate_cta:
-  title: "Seu primeiro template está pronto. Agora falta a plataforma para vender."
-  description: "A Kiwify é a plataforma mais simples para hospedar, vender e entregar seus templates. Crie sua página de vendas em menos de 1 hora."
-  buttonText: "Criar conta gratuita na Kiwify"
-  url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---
 
 Se até um ebook parece trabalhoso demais — escrever 30 páginas, revisar, formatar — o template digital no Canva é o produto mais simples que existe. Você não precisa escrever, não precisa gravar, não precisa editar vídeo. Precisa apenas saber arrastar e soltar elementos prontos.

@@ -5,11 +5,6 @@ pubDate: 2026-07-19
 heroImage: '../../assets/hero-mei-autonomo.jpg'
 tags: ["Sair da CLT"]
 keywords: ["mei ou autônomo", "diferença mei autônomo", "o que escolher mei ou autônomo", "mei para quem sai da clt", "como formalizar renda extra"]
-affiliate_cta:
-  title: "Quer estruturar sua renda antes de sair da CLT?"
-  description: "Acesse o método completo para construir renda online e se preparar para a transição com segurança."
-  buttonText: "Quero me preparar para sair da CLT"
-  url: "https://kiwify.app/3YU6nCF?afid=29W87vGC"
 ---
 
 Uma das primeiras dúvidas de quem decide sair da CLT e começar a trabalhar por conta própria é: MEI ou autônomo? As duas opções são legais, mas têm implicações muito diferentes em impostos, benefícios e limites de faturamento.

@@ -7,9 +7,9 @@ heroImage: '../../assets/hero-afiliado.jpg'
 tags: ["Afiliados"]
 keywords: ["como escolher produtos para divulgar como afiliado", "melhores produtos afiliados", "como ser afiliado hotmart", "produtos para afiliados iniciantes", "como escolher nicho afiliado"]
 affiliate_cta:
-  title: "Quer aprender a escolher e divulgar produtos como afiliado do zero?"
-  description: "Acesse o treinamento completo para afiliados iniciantes e comece a gerar comissões."
-  buttonText: "Acessar o treinamento"
+  title: "Comunidade indicada: Comunidade VSA"
+  description: "Comunidade paga, vendida na Cakto, sobre como ganhar dinheiro como afiliado online. Link de afiliado: posso receber comissão, sem custo extra para você."
+  buttonText: "Ver a Comunidade VSA na Cakto"
   url: "https://cakto.app/3RtKUai/?affiliate=Je2BWvVc"
 ---
 
