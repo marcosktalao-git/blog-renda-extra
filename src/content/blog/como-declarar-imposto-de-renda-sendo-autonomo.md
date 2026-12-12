@@ -2,146 +2,148 @@
 title: "Como declarar imposto de renda sendo autônomo"
 description: "Guia completo de como declarar imposto de renda sendo autônomo ou MEI: o que declarar, como calcular o imposto devido e evitar erros de malha fina."
 pubDate: 2026-07-07
-updatedDate: 2026-07-07
+updatedDate: 2026-12-12
 heroImage: '../../assets/hero-imposto-renda-autonomo.jpg'
 tags: ["Sair da CLT"]
 keywords: ["declarar imposto de renda autônomo", "IR para autônomo", "imposto de renda MEI", "declaração de renda autônomo", "como declarar renda extra no imposto de renda"]
 ---
 
-Uma das maiores dúvidas de quem sai da CLT e começa a trabalhar por conta própria é: como declarar imposto de renda? Na CLT, a empresa declarava tudo. Como autônomo, a responsabilidade é sua.
+Uma das maiores dúvidas de quem sai da CLT e começa a trabalhar por conta própria é: como declarar imposto de renda? Na CLT, a empresa retinha o imposto e informava seus rendimentos. Como autônomo, organizar e declarar passa a ser responsabilidade sua.
 
-A declaração de imposto de renda para autônomo não é tão complexa quanto parece. Mas erros comuns podem levar à malha fina ou pagamento de impostos a mais do que o devido.
+A declaração não é tão complexa quanto parece, mas erros comuns podem levar à malha fina ou a pagar mais imposto do que o devido.
+
+> Atualização de dezembro de 2026: as regras do imposto de renda mudaram em 2026 (Lei 15.270/2025). Neste guia, cada valor indica a qual ano ele se refere. Confira sempre o site da Receita Federal antes de declarar.
 
 ## Quem precisa declarar imposto de renda
 
-Nem todo autônomo precisa declarar. A obrigação depende dos rendimentos recebidos no ano anterior.
+Nem todo autônomo precisa declarar. A obrigação depende dos rendimentos do ano anterior. Na declaração entregue em 2026 (ano-calendário 2025, prazo de 23 de março a 29 de maio de 2026), precisava declarar quem, em 2025:
 
-### Regras gerais de obrigatoriedade
+- recebeu rendimentos tributáveis acima de R$ 35.584,00 (salário, serviços de autônomo, aluguéis e outros);
+- recebeu rendimentos isentos, não tributáveis ou tributados exclusivamente na fonte acima de R$ 200 mil;
+- tinha bens e direitos acima de R$ 800 mil;
+- se enquadrou em outras situações previstas pela Receita Federal.
 
-Para o ano-calendário de 2025 (declarado em 2026), precisa declarar quem recebeu rendimentos tributáveis acima de R$ 30.639,90 no ano. Isso inclui CLT, autônomo, MEI, aluguéis, pensões e outras fontes.
+Ser MEI ou autônomo não obriga nem dispensa ninguém de declarar. O que vale são os rendimentos e as demais regras da Receita. Os limites da declaração de 2027 (ano-calendário 2026) são divulgados pela Receita no início do ano, então confira os valores antes de decidir.
 
-Quem recebeu rendimentos isentos ou não tributáveis acima de R$ 200 mil. Quem fez operações em bolsa de valores. Quem tinha patrimônio acima de R$ 800 mil.
+## O que mudou em 2026
 
-### Autônomo sem MEI
+Desde 1º de janeiro de 2026, a Lei 15.270/2025 ampliou a isenção do imposto de renda: quem recebe até R$ 5.000 por mês em rendimentos tributáveis não paga imposto, com redução parcial do imposto para rendas entre R$ 5.000,01 e R$ 7.350. Acima disso, vale a tabela progressiva normal. Isso vale para a retenção na fonte e para o carnê-leão.
 
-Se você presta serviços como pessoa física para empresas, a empresa que te contratou já recolheu o IR na fonte (IRRF). Você declara o valor recebido como rendimento tributável e o IRRF como imposto pago.
-
-Se você presta serviços para pessoas físicas, não há IRRF. Você declara o valor recebido e paga o imposto devido na declaração anual ou via carnê-leão.
-
-### MEI
-
-O MEI tem regras simplificadas. A declaração anual do MEI (DASN-SIMEI) é separada da declaração de imposto de renda da pessoa física.
-
-Na declaração de IR da pessoa física, o MEI declara os rendimentos da empresa como rendimentos isentos (pró-labore dentro do limite de isenção). O lucro da empresa (receita - despesas) também é isento.
+A isenção depende do valor mensal. Segundo a Receita, quem recebe de mais de uma fonte pode ter imposto a pagar no ajuste anual, mesmo sem retenção durante o ano. Esses efeitos aparecem na declaração de 2027.
 
 ## Como declarar rendimentos de autônomo
 
-### Rendimentos de pessoa jurídica (empresa pagou)
+### Rendimentos recebidos de empresas (pessoa jurídica)
 
-Informe na ficha "Rendimentos Tributáveis Recebidos de Pessoa Jurídica". Coloque o valor total recebido da empresa no ano. O IRRF descontado em cada pagamento vai na mesma ficha.
+A empresa que contratou você pode reter imposto na fonte (IRRF) e fornece o informe de rendimentos. Você declara o valor recebido na ficha "Rendimentos Tributáveis Recebidos de Pessoa Jurídica" e informa o imposto retido como imposto já pago.
 
-### Rendimentos de pessoa física (cliente pessoa física)
+### Rendimentos recebidos de pessoas físicas
 
-Precisa declarar via carnê-leão ao longo do ano. O carnê-leão é um programa da Receita Federal onde você registra os rendimentos mensalmente e paga o imposto devido.
+Quando o cliente é pessoa física (ou o pagamento vem do exterior), não há retenção na fonte, e o imposto é calculado e recolhido todo mês pelo carnê-leão. Hoje isso é feito no serviço Carnê-Leão Web da Receita Federal, com login gov.br. Os dados ficam integrados à declaração anual, na ficha "Rendimentos Tributáveis Recebidos de Pessoa Física e do Exterior".
 
-Se você não fez o carnê-leão ao longo do ano, declara tudo na declaração anual. Nesse caso, o imposto será calculado no ajuste anual e pode gerar um valor alto para pagar de uma vez.
+Se você deixar de registrar e pagar durante o ano, o imposto aparece no ajuste anual e pode vir com acréscimos legais. Preencher o carnê-leão não substitui a declaração anual: você ainda precisa conferir se está obrigado a declarar.
 
-### Rendimentos do MEI
+### MEI
 
-Na ficha "Rendimentos Isentos e Não Tributáveis", linha "Lucro de empresa individual (MEI)". Valor: receita total do MEI - despesas documentadas. Se não tiver despesas: 30% a 50% da receita (dependendo da atividade) é considerado lucro isento.
+O MEI é, ao mesmo tempo, pessoa jurídica e pessoa física. A declaração anual do MEI (DASN-SIMEI) é separada da declaração de imposto de renda da pessoa física. Para decidir entre os dois caminhos, veja o guia [MEI ou autônomo: o que escolher quando sair da CLT](/blog/mei-ou-autonomo-o-que-escolher-quando-sair-da-clt).
+
+No imposto de renda da pessoa física, parte do lucro do MEI é isenta. Para o MEI que não mantém escrituração contábil, a parcela isenta é a receita bruta do ano multiplicada por 8% (comércio, indústria e transporte de cargas), 16% (transporte de passageiros) ou 32% (serviços em geral). Esse valor vai na ficha "Rendimentos Isentos e Não Tributáveis", linha 13 (lucros e dividendos recebidos pelo titular).
+
+O que passa da parcela isenta é rendimento tributável, e o pró-labore, se houver, também é tributável. O passo a passo oficial está na pergunta 184 do Perguntas e Respostas do IRPF 2026, da Receita Federal.
+
+Exemplo ilustrativo (fictício): um MEI de serviços teve receita de R$ 42.000 no ano e despesas de R$ 6.000, então o lucro foi de R$ 36.000. A parcela isenta é R$ 42.000 x 32% = R$ 13.440. Os outros R$ 22.560 (R$ 36.000 menos R$ 13.440) entram como rendimento tributável.
 
 ## Deduções que reduzem o imposto
 
-### Despesas necessárias para o trabalho
+Na declaração completa, você pode abater despesas que a lei permite. Guarde os comprovantes de tudo.
 
-Internet, telefone, equipamentos, material de escritório, assinaturas de software, livros técnicos. Despesas comprovadas com nota fiscal em seu nome ou da sua empresa.
+### Plano de saúde e despesas médicas
 
-### Plano de saúde
-
-Valor integral do plano de saúde (seu e de dependentes) pode ser deduzido. Essa é uma das deduções mais relevantes para quem saiu da CLT e perdeu o plano corporativo. Se você quer criar uma fonte de renda que cubra esses custos, veja [como criar planilhas e vender online](/blog/como-criar-planilhas-e-vender-online).
+Despesas médicas, incluindo o plano de saúde seu e de dependentes, podem ser deduzidas, sem limite de valor, desde que comprovadas.
 
 ### Educação
 
-Despesas com educação própria e de dependentes: escola, faculdade, cursos técnicos. Limite de R$ 3.561,50 por pessoa por ano.
+Despesas com educação própria e de dependentes (escola, faculdade, cursos técnicos) têm limite de R$ 3.561,50 por pessoa ao ano, valor válido na declaração de 2026.
 
 ### Previdência (INSS)
 
-Contribuições ao INSS como contribuinte individual ou MEI podem ser deduzidas. As contribuições do MEI (5% do salário mínimo) e as do carnê (11% a 20%) entram como dedução.
+A contribuição ao INSS como contribuinte individual ou como MEI pode ser deduzida.
+
+### Despesas da atividade (livro-caixa)
+
+Quem recebe de pessoas físicas ou do exterior e mantém livro-caixa pode deduzir despesas necessárias à atividade, com comprovantes. Despesas pessoais não entram. Confirme as regras no Perguntas e Respostas do IRPF.
+
+### Declaração simplificada
+
+Em vez de informar deduções, você pode optar pela declaração simplificada: desconto padrão de 20% dos rendimentos tributáveis, com teto. Vale comparar qual modelo gera menos imposto.
 
 ## Como calcular o imposto devido
 
-O imposto de renda para pessoa física é progressivo. Quanto mais você ganha, maior a alíquota.
+O imposto de renda da pessoa física é progressivo: quanto maior a base de cálculo, maior a alíquota. Para a declaração entregue em 2026 (ano-calendário 2025), as primeiras faixas da tabela anual são:
 
-### Tabela progressiva 2025
+- até R$ 28.467,20: isento;
+- de R$ 28.467,21 a R$ 33.919,80: 7,5%, com parcela a deduzir de R$ 2.135,04;
+- de R$ 33.919,81 a R$ 45.012,60: 15%, com parcela a deduzir de R$ 4.679,03;
+- acima disso, as alíquotas sobem para 22,5% e 27,5%.
 
-Até R$ 2.259,20 por mês: isento. De R$ 2.259,21 a R$ 2.826,65: 7,5%. De R$ 2.826,66 a R$ 3.751,05: 15%. De R$ 3.751,06 a R$ 4.664,68: 22,5%. Acima de R$ 4.664,68: 27,5%.
+A conta é: base de cálculo x alíquota, menos a parcela a deduzir. Para a declaração de 2027, as novas regras da Lei 15.270/2025 mudam o resultado, então use o programa da Receita.
 
-### Exemplo prático
+### Exemplo ilustrativo (ano-calendário 2025)
 
-Rendimento anual de R$ 60 mil como autônomo, sem CLT. Com deduções de plano de saúde (R$ 6 mil), INSS (R$ 4 mil) e educação (R$ 3 mil), a base de cálculo cai para R$ 47 mil. Imposto devido: cerca de R$ 4.500. Parcelado em 8 vezes, a parcela é de aproximadamente R$ 560.
+Exemplo fictício: uma pessoa teve R$ 49.500 de rendimentos tributáveis no ano, entre CLT e trabalho autônomo, e R$ 4.000 de imposto retido na fonte. Na declaração completa, deduziu R$ 14.800 (plano de saúde R$ 7.200, educação R$ 3.500 e INSS R$ 4.100).
+
+- Base de cálculo: R$ 49.500 menos R$ 14.800 = R$ 34.700.
+- Faixa de 15%: R$ 34.700 x 15% = R$ 5.205,00, menos R$ 4.679,03 = R$ 525,97 de imposto devido.
+- Como R$ 4.000 já foram retidos, a restituição seria de R$ 3.474,03.
+
+Sem informar as deduções, a base seria maior e o imposto devido também. Por isso vale guardar notas fiscais e comprovantes de plano de saúde, educação e INSS.
 
 ### Parcelamento do imposto devido
 
-O imposto devido pode ser parcelado em até 8 vezes mensais, com valor mínimo de R$ 50 por parcela.
+Quando há imposto a pagar, ele pode ser parcelado em até 8 quotas mensais, com valor mínimo de R$ 50 por quota. Confirme no programa da Receita.
 
 ## Erros comuns que levam à malha fina
 
 ### Esquecer rendimentos recebidos
 
-Toda nota fiscal emitida, todo Pix recebido como prestador de serviço, todo valor que entrou na conta por trabalho autônomo precisa ser declarado. A Receita cruza dados com bancos e prefeituras.
+Toda nota fiscal emitida e todo Pix recebido por trabalho autônomo precisam ser considerados. A Receita cruza informações recebidas de várias fontes.
 
-### Declarar rendimento do MEI como tributável
+### Declarar o lucro do MEI sem separar a parte isenta
 
-Rendimento do MEI (dentro das regras de isenção) é isento na pessoa física. Declarar como tributável gera pagamento de imposto a mais. Ou pior: não declarar pode ser interpretado como omissão.
+Lançar todo o lucro como isento, ou todo como tributável, leva a erro: ou você deixa de declarar rendimento tributável, ou paga imposto a mais. Separe a parcela isenta do que é tributável.
 
 ### Não declarar despesas dedutíveis
 
-Cada despesa dedutível não declarada é imposto pago a mais. Guarde notas fiscais de plano de saúde, educação e despesas profissionais.
+Cada despesa dedutível que você deixa de informar pode significar imposto pago a mais. Guarde as notas fiscais e os comprovantes.
 
-### Confundir regime de tributação
+### Confundir pessoa física e empresa
 
-Autônomo sem MEI e autônomo com MEI têm regras diferentes de declaração. Entender a diferença entre rendimento da empresa e rendimento da pessoa física é essencial para não pagar imposto a mais nem correr risco de malha fina.
-
-## Exemplo prático: a declaração de Marcelo
-
-Marcelo trabalhou como CLT até março de 2025 e depois pediu demissão para atuar como autônomo. Ele precisa declarar o imposto de renda em 2026 referente ao ano-calendário de 2025.
-
-Nos 3 meses como CLT, Marcelo recebeu R$ 13.500 no total. A empresa recolheu IRRF de R$ 1.200 nesse período. Ele declarou esses valores na ficha de Rendimentos Tributáveis Recebidos de Pessoa Jurídica.
-
-Nos 9 meses como autônomo, Marcelo prestou serviços para empresas (que recolheram IRRF) e para pessoas físicas (sem retenção na fonte). Ele emitiu notas fiscais que totalizaram R$ 36.000 como autônomo. As empresas recolheram R$ 2.800 de IRRF.
-
-Como Marcelo recebeu de pessoas físicas ao longo do ano sem fazer carnê-leão, ele declarou todos os rendimentos recebidos na declaração anual de ajuste.
-
-Do lado das deduções, Marcelo tinha: plano de saúde próprio de R$ 7.200 no ano, despesas com educação de R$ 3.500, INSS como contribuinte individual de R$ 4.100 e despesas profissionais (internet, equipamentos) de R$ 2.800.
-
-Com base nessas informações, a declaração ficou assim:
-
-Rendimentos tributáveis: CLT (R$ 13.500) + Autônomo (R$ 36.000) = R$ 49.500. Total de IRRF: R$ 1.200 + R$ 2.800 = R$ 4.000. Deduções: plano de saúde (R$ 7.200) + educação (R$ 3.500) + INSS (R$ 4.100) + despesas profissionais (R$ 2.800) = R$ 17.600. Base de cálculo: R$ 49.500 - R$ 17.600 = R$ 31.900.
-
-Imposto devido pela tabela progressiva: aproximadamente R$ 3.800. Como ele já teve R$ 4.000 retidos na fonte, Marcelo teve R$ 200 de imposto a restituir. Se Marcelo não tivesse declarado as deduções, a base de cálculo seria maior e ele poderia ter imposto a pagar em vez de restituição.
-
-O exemplo de Marcelo mostra a importância de organizar documentos de cada fonte de renda e manter registros de todas as despesas dedutíveis. Se ele não tivesse guardado as notas fiscais do plano de saúde e dos equipamentos, teria pago mais de R$ 1.000 de imposto adicional. Um erro simples de documentação pode custar caro na declaração anual. Para quem está pensando em fazer a transição, vale a pena ver [como organizar as finanças antes de sair da CLT](/blog/como-organizar-financas-antes-de-sair-da-clt) e o [checklist completo antes de pedir demissão da CLT](/blog/checklist-completo-antes-de-pedir-demissao-da-clt).
+Os rendimentos da pessoa física e os da empresa (MEI) têm regras diferentes. Entender essa diferença evita pagar imposto a mais e reduz o risco de malha fina.
 
 ## Perguntas Frequentes
 
-### Preciso declarar imposto de renda todo mês como autônomo?
+### Preciso fazer algum recolhimento todo mês como autônomo?
 
-Se você recebe de pessoa física, precisa fazer o carnê-leão mensalmente. Se recebe apenas de empresas (que já retêm IR na fonte), a declaração é apenas anual. O carnê-leão é obrigatório quando o valor mensal ultrapassa R$ 2.259,20.
+Se você recebe de pessoa física ou do exterior, o carnê-leão é mensal, pelo Carnê-Leão Web. Se recebe só de empresas que retêm o imposto na fonte, o acerto é feito na declaração anual. Em 2026, a Lei 15.270/2025 zera o imposto de quem tem rendimentos tributáveis de até R$ 5.000 por mês, mas confira se há outros critérios que obriguem a declarar.
 
 ### O que acontece se eu não declarar?
 
-Multa por atraso na entrega da declaração: 1% ao mês sobre o imposto devido, limitado a 20%. CPF pode ficar irregular, impedindo empréstimos, financiamentos e emissão de passaporte. Em casos graves, a omissão pode ser tratada como sonegação fiscal.
+Quem entrega fora do prazo paga multa de 1% ao mês sobre o imposto devido, com mínimo de R$ 165,74 e máximo de 20% do imposto. O CPF pode ficar irregular, o que atrapalha empréstimos, financiamentos e emissão de passaporte. Em casos graves, a omissão pode ser tratada como sonegação fiscal.
 
 ### Como comprovar renda como autônomo para bancos?
 
-Notas fiscais emitidas, extratos bancários com entradas regulares, declaração de imposto de renda, contrato de prestação de serviços. Quanto mais documentos oficiais, melhor.
+Notas fiscais emitidas, extratos bancários com entradas regulares, declaração de imposto de renda e contrato de prestação de serviços. Quanto mais documentos oficiais, melhor.
 
 ### MEI paga imposto de renda?
 
-O MEI paga INSS e ISS (no DAS mensal). O imposto de renda da pessoa física é separado. O lucro do MEI (até o limite legal) é isento de IR na pessoa física. Se o MEI tiver outras fontes de renda acima do limite, declara normalmente.
+O DAS mensal do MEI cobre INSS e ICMS ou ISS. No imposto de renda da pessoa física, parte do lucro do MEI é isenta (8%, 16% ou 32% da receita, conforme a atividade) e o restante é tributável. Se o MEI tiver outros rendimentos, vale a regra geral de obrigatoriedade.
+
+## Fontes consultadas
+
+Receita Federal (regras do IRPF 2026, Instrução Normativa RFB 2.312/2026, orientações sobre a redução do imposto em 2026 e Perguntas e Respostas do IRPF 2026), Lei 15.270/2025 e Sebrae (MEI e Imposto de Renda). Última revisão: dezembro de 2026.
 
 ## Conclusão
 
-Declarar imposto de renda como autônomo exige organização, mas não é um bicho de sete cabeças. Mantenha registros de todas as receitas e despesas. Separe o dinheiro do imposto mensalmente. Declare tudo corretamente e dentro do prazo.
+Declarar imposto de renda como autônomo exige organização, mas não é um bicho de sete cabeças. Mantenha registros de todas as receitas e despesas, separe o dinheiro do imposto todo mês e declare dentro do prazo.
 
-A diferença entre pagar imposto a mais ou a menos está nos detalhes: deduções corretas, classificação certa dos rendimentos e documentação organizada. Com essas práticas, a declaração deixa de ser um problema anual e vira parte da rotina financeira. O segredo é manter a disciplina ao longo do ano com registros organizados, não apenas na época da declaração.
+A diferença entre pagar imposto a mais ou a menos está nos detalhes: deduções corretas, classificação certa dos rendimentos e documentação organizada. Para quem está planejando a saída da CLT, veja também [como organizar as finanças antes de sair da CLT](/blog/como-organizar-financas-antes-de-sair-da-clt) e o [checklist completo antes de pedir demissão da CLT](/blog/checklist-completo-antes-de-pedir-demissao-da-clt).
