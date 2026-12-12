@@ -2,7 +2,7 @@
 title: "Aviso prévio e direitos: o que saber antes de sair da CLT"
 description: "Tudo que você precisa saber sobre aviso prévio e seus direitos antes de sair da CLT: prazos, valores, plano de saúde, FGTS e como calcular cada item."
 pubDate: 2026-07-07
-updatedDate: 2026-07-07
+updatedDate: 2026-12-11
 heroImage: '../../assets/hero-aviso-previo.jpg'
 tags: ["Sair da CLT"]
 keywords: ["aviso prévio CLT", "direitos ao pedir demissão", "saída da CLT direitos", "aviso prévio trabalhado ou indenizado", "o que levar em conta antes de sair do emprego"]
@@ -18,19 +18,19 @@ Aviso prévio é a comunicação que uma parte faz à outra sobre o encerramento
 
 ### Aviso prévio trabalhado vs. indenizado
 
-No aviso prévio trabalhado, você cumpre o período normalmente, trabalhando 30 dias com redução de 2 horas diárias ou 7 dias corridos no final para buscar novo emprego. No aviso prévio indenizado, a empresa dispensa o cumprimento do prazo e paga o valor correspondente.
+No aviso prévio trabalhado, o empregado cumpre o período normalmente. Quando o aviso é dado pela empresa, a jornada é reduzida em 2 horas por dia, ou o empregado pode faltar nos últimos 7 dias corridos (art. 488 da CLT). Quem pede demissão não tem essa redução por lei, só se a empresa concordar. No aviso prévio indenizado, a empresa dispensa o cumprimento do prazo e paga o valor correspondente.
 
 ### Como calcular o prazo do aviso prévio
 
-A regra base é de 30 dias para até 1 ano de serviço na mesma empresa. A cada ano adicional, acrescentam-se 3 dias, até o limite de 60 dias adicionais.
+A regra base é de 30 dias para até 1 ano de serviço na mesma empresa. A cada ano completo de serviço, acrescentam-se 3 dias, até o limite de 60 dias adicionais, conforme a Lei 12.506/2011.
 
-Na prática: 1 ano de trabalho = 30 dias. 5 anos = 30 + 12 = 42 dias. 20 anos = 30 + 60 = 90 dias (máximo legal).
+Na prática, contando anos completos de trabalho: 1 ano = 33 dias. 5 anos = 30 + 15 = 45 dias. 20 anos = 30 + 60 = 90 dias (máximo legal).
 
 ### Aviso prévio proporcional ao tempo de serviço
 
 O aviso prévio proporcional é um direito do trabalhador demitido sem justa causa. Para quem pede demissão, não há proporcionalidade — o prazo é de 30 dias, independentemente do tempo de casa.
 
-Se você quer saber os detalhes de cada regra, veja o guia sobre [MEI ou autônomo: o que escolher quando sair da CLT](/blog/mei-ou-autonomo-o-que-escolher-quando-sair-da-clt).
+Para saber quanto guardar antes de sair, veja o guia de [como calcular sua reserva de emergência para sair da CLT](/blog/como-calcular-sua-reserva-de-emergencia-para-sair-da-clt).
 
 ## O que você recebe no aviso prévio indenizado
 
@@ -70,15 +70,15 @@ Muitas empresas aceitam negociar o aviso prévio, especialmente em cargos que n�
 
 ## O que acontece com o plano de saúde
 
-O plano de saúde é uma das maiores preocupações de quem sai da CLT. A lei garante o direito de manutenção por até 24 meses após a demissão.
+O plano de saúde é uma das maiores preocupações de quem sai da CLT. A lei prevê o direito de manter o plano da empresa, mas só em situações específicas e por tempo limitado.
 
-### Direito de manutenção do plano por 24 meses
+### Quando existe o direito de manter o plano
 
-Pela Lei 9.656/98, o ex-empregado tem direito de permanecer no plano de saúde da empresa por até 24 meses, nas mesmas condições de cobertura. O valor, no entanto, é integral — você assume a parte que a empresa pagava.
+Pelo art. 30 da Lei 9.656/98, quem é demitido sem justa causa e contribuía com a mensalidade do plano pode permanecer nele por um terço do tempo de contribuição, no mínimo 6 e no máximo 24 meses, nas mesmas condições de cobertura. O valor passa a ser integral: você assume a sua parte e a da empresa. O texto da lei fala em demissão sem justa causa, e quem pede demissão normalmente não tem esse direito. Confirme o seu caso com o RH e com a operadora.
 
 ### Quanto custa manter o plano individualmente
 
-O valor pode ser de 2 a 4 vezes o que você pagava como funcionário. Uma família de 4 pessoas pode gastar de R$ 800 a R$ 1.500 por mês.
+O valor costuma ser bem maior do que você pagava como funcionário, porque passa a incluir a parte da empresa. Peça uma simulação à operadora antes de decidir.
 
 ### Alternativas ao plano de saúde corporativo
 
@@ -110,7 +110,7 @@ Sair da CLT sem uma reserva financeira de pelo menos 6 meses de despesas é o er
 
 ### Ignorar o custo do plano de saúde
 
-Muitos profissionais pedem demissão e só depois descobrem quanto custa manter um plano de saúde individual. O valor pode ser de R$ 400 a R$ 1.500 por mês dependendo da idade e do número de dependentes. Esse custo precisa estar no cálculo do quanto você precisa faturar como autônomo para manter o mesmo padrão de vida.
+Muitos profissionais pedem demissão e só depois descobrem quanto custa manter um plano de saúde individual. O valor varia conforme a idade e o número de dependentes, então peça uma simulação antes de decidir. Esse custo precisa estar no cálculo do quanto você precisa faturar como autônomo para manter o mesmo padrão de vida.
 
 ### Não negociar a saída com a empresa
 
@@ -122,13 +122,13 @@ O FGTS acumulado ao longo dos anos pode representar dezenas de milhares de reais
 
 ## Exemplo prático: o cálculo de Rodrigo
 
-Rodrigo trabalhava como analista de TI em uma empresa de médio porte, ganhava R$ 5.500 líquidos mais benefícios. Ele decidiu pedir demissão para se tornar consultor autônomo.
+Exemplo ilustrativo (fictício): Rodrigo trabalhava como analista de TI em uma empresa de médio porte, ganhava R$ 5.500 líquidos mais benefícios. Ele decidiu pedir demissão para se tornar consultor autônomo.
 
-Antes de protocolar o pedido, Rodrigo fez as contas. Calculou o valor real do CLT: salário de R$ 5.500 + plano de saúde (R$ 700) + vale alimentação (R$ 600) + FGTS (R$ 440) + férias e 13 proporcionais. Total: aproximadamente R$ 7.500 por mês de valor real.
+Antes de protocolar o pedido, Rodrigo fez as contas. Calculou o valor real do CLT: salário de R$ 5.500 + plano de saúde (R$ 700) + vale alimentação (R$ 600) + FGTS (R$ 440) + férias e 13 proporcionais. Total: aproximadamente R$ 8.300 por mês de valor real.
 
-Ele também calculou os custos que teria como autônomo: INSS de 20% sobre o faturamento, plano de saúde individual de R$ 650 e a ausência de férias remuneradas. Para manter o mesmo padrão de vida, ele precisaria faturar cerca de R$ 9.000 por mês como autônomo.
+Ele também calculou os custos que teria como autônomo: contribuição ao INSS por conta própria, plano de saúde individual de R$ 650 e a ausência de férias remuneradas. Para manter o mesmo padrão de vida, ele precisaria faturar cerca de R$ 9.000 por mês como autônomo, sem contar impostos e contribuições.
 
-Rodrigo negociou a saída com a empresa. Pediu demissão com aviso prévio de 30 dias trabalhados com redução de 2 horas diárias — o que lhe deu tempo para buscar os primeiros clientes. A empresa concordou em manter o plano de saúde por mais 6 meses como parte do acordo de saída.
+Rodrigo negociou a saída com a empresa. Pediu demissão e combinou com a empresa trabalhar os 30 dias de aviso com jornada reduzida em 2 horas por dia, o que lhe deu tempo para buscar os primeiros clientes. A empresa concordou em manter o plano de saúde por mais 6 meses como parte do acordo de saída.
 
 Nos primeiros 3 meses como autônomo, Rodrigo faturou uma média de R$ 4.500 — menos da metade do necessário. Mas a reserva de emergência de 8 meses que ele tinha garantiu que não passasse aperto. No sexto mês, o faturamento chegou a R$ 7.000. No nono mês, ultrapassou R$ 9.000.
 
@@ -138,7 +138,7 @@ O planejamento de Rodrigo evitou os erros mais comuns: ele não saiu sem reserva
 
 ### Preciso cumprir aviso prévio se pedir demissão?
 
-Sim, salvo se a empresa dispensar o cumprimento. O prazo é de 30 dias, e você pode optar por trabalhar com redução de 2 horas diárias ou faltar 7 dias corridos no final do período para buscar novo emprego.
+Sim, salvo se a empresa dispensar o cumprimento. O prazo é de 30 dias. A redução de 2 horas diárias (ou os 7 dias de ausência no fim do aviso) vale quando o aviso é dado pela empresa. No pedido de demissão, isso só existe se a empresa concordar.
 
 ### O que acontece se eu não cumprir o aviso prévio?
 
@@ -151,6 +151,10 @@ O valor é igual ao salário mensal acrescido de médias de horas extras e adici
 ### Tenho direito a seguro-desemprego se pedir demissão?
 
 Não. O seguro-desemprego é concedido apenas ao trabalhador demitido sem justa causa. Pedido de demissão não gera direito ao benefício.
+
+## Fontes consultadas
+
+Lei 12.506/2011 (aviso prévio proporcional), Nota Técnica MTE 184/2012, CLT (arts. 487 e 488), Lei 9.656/1998 (art. 30) e a cartilha da ANS sobre demitidos e aposentados (2025). Última revisão: dezembro de 2026.
 
 ## Conclusão
 
